@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 14,
+  "count": 15,
   "deals": [
+    {
+      "id": 147,
+      "title": "역대급 초특가 26년산 영호진미 햅쌀 10kg 22,680원 (무배)",
+      "mall": "두타온",
+      "category": "식품/생필품",
+      "effective_price": "22,680원 무료배송 / kg당 2,268원",
+      "price_krw": 22680,
+      "verdict": "역대가 추천",
+      "summary": "• 26년산 영호진미 당일도정 햅쌀 10kg, kg당 2,268원 최저가권\n• 두타온 자체몰 구매 필요, 등급(상/특) 및 도정일 표기 확인 권장",
+      "url": "https://www.dootaon.com/shop/shopdetail.html?",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/147.png",
+      "published_at": "2026-12-10T07:20:01+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/147/"
+    },
     {
       "id": 145,
       "title": "펩시 (깜짝50%쿠폰 타겟)펩시 제로슈거 라임 355ml",
