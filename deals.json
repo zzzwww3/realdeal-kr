@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 17,
+  "count": 18,
   "deals": [
+    {
+      "id": 154,
+      "title": "PS5 포텔 플레이어 미드나이트 블랙 (368,000원/무배)",
+      "mall": "컴퓨존",
+      "category": "게임/SW",
+      "effective_price": "368,000원 무료배송 (19시 라이브 최대 할인가)",
+      "price_krw": 368000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 컴퓨존 19시 라이브 최대 할인가 368,000원 무료배송\n• 컴퓨존 자주 이용 시 체감가 유리, 슬림 합본 구성과 비교 권장",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755378",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/154.jpg",
+      "published_at": "2026-12-10T08:46:17+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/154/"
+    },
     {
       "id": 150,
       "title": "씨러스 알파인",
