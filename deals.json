@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 9,
+  "count": 10,
   "deals": [
+    {
+      "id": 21,
+      "title": "Z-EDGE 모니터 260Hz IPS WQHD 2560x1440 1ms G27I2K (jpy 18,817 / 직배, 무배)",
+      "mall": "Amazon.jp",
+      "category": "IT/가전",
+      "effective_price": "18,817엔 (약 17~18만원대) 직배 무료배송",
+      "price_krw": null,
+      "verdict": "바로 담을 수준",
+      "summary": "• 27인치 QHD 260Hz Fast IPS 스펙을 10만원대 후반에 구매 가능\n• 해외 직구라 국내 AS 불가하며 110V 전원 어댑터·케이블 확인 필요",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=126996",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/21.jpg",
+      "published_at": "2026-12-09T23:33:14+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/21/"
+    },
     {
       "id": 82,
       "title": "가전수리올케어",
