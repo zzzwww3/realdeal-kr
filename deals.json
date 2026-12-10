@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 56,
+  "count": 57,
   "deals": [
+    {
+      "id": 513,
+      "title": "TEEVOGO 건조분쇄기 음식물 처리기 (195,460원/와우무료)",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "195,460원 와우무료배송",
+      "price_krw": 195460,
+      "verdict": "패스 권장",
+      "summary": "• 스테인리스 코팅·고온 자동세척 지원 건조분쇄형 처리기\n• 일반가와 큰 차이 없어 뚜렷한 핫딜 할인 메리트 부족",
+      "url": "https://link.coupang.com/a/jm1pH5y5i8",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/513.jpg",
+      "published_at": "2026-12-10T22:40:50+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/513/"
+    },
     {
       "id": 481,
       "title": "한방순살족발(앞300g)+미니족(앞500g)+매콤소스(100g) (10,900원/무료)",
