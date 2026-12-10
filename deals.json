@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 32,
+  "count": 33,
   "deals": [
+    {
+      "id": 276,
+      "title": "낫싱 cmf 클립 프로 이어폰",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "99,000원 (배송비 본문 확인)",
+      "price_krw": 99000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 낫싱 CMF 클립형 오픈 이어폰, 알구몬 실시간 랭킹 5위\n• 배송비 유무 및 네이버페이 적립·쿠폰 조건 본문 확인 필요",
+      "url": "https://www.algumon.com/n/deal/1087283",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://www.algumon.com/assets/img/post-thumb.png?v=2",
+      "published_at": "2026-12-10T14:07:37+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/276/"
+    },
     {
       "id": 271,
       "title": "나랑드사이다 제로 345ml 24캔(타겟쿠폰 6200원)",
