@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 53,
+  "count": 54,
   "deals": [
+    {
+      "id": 486,
+      "title": "제로 초코파이 12입 336g 3개 (10,900원/무료)",
+      "mall": "11번가",
+      "category": "식품/생필품",
+      "effective_price": "10,900원 무료배송 / 박스당 약 3,633원 (개당 약 303원)",
+      "price_krw": 10900,
+      "verdict": "바로 담을 수준",
+      "summary": "• 박스당 3,633원(개당 약 303원) 무료배송으로 시중가 대비 저렴\n• 대체감미료 함유로 과다 섭취 시 배탈 주의, 당류 제한 간식용 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755611",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/486.jpg",
+      "published_at": "2026-12-10T21:39:49+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/486/"
+    },
     {
       "id": 459,
       "title": "호주 마카다미아 오일500ml (11,700원/무료)",
