@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 51,
+  "count": 52,
   "deals": [
+    {
+      "id": 483,
+      "title": "VIPER V3 PRO SE 외 3개",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "99,900원 (배송비 본문 확인)",
+      "price_krw": 99900,
+      "verdict": "바로 담을 수준",
+      "summary": "• 레이저 초경량 무선 게이밍 마우스 9만원대 특가\n• 옵션별 모델 차이·배송비·구성품 여부 확인 필요",
+      "url": "https://www.algumon.com/n/deal/1087465",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/483.webp",
+      "published_at": "2026-12-10T20:55:46+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/483/"
+    },
     {
       "id": 419,
       "title": "배스킨라빈스 민트초코 우유, 190ml, 24개",
