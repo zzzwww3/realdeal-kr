@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 25,
+  "count": 26,
   "deals": [
+    {
+      "id": 189,
+      "title": "로드위너 유막제거제+발수코팅제 세트 (9,540원/무료배송)",
+      "mall": "롯데온",
+      "category": "생활/기타",
+      "effective_price": "9,540원 무료배송 (유막제거 100ml + 발수코팅 500ml)",
+      "price_krw": 9540,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 유막제거 100ml·발수코팅 500ml 세트 1만원 미만 무배\n• 저가형 브랜드로 가성비 입문용·셀프 시공자 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755406",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/189.jpg",
+      "published_at": "2026-12-10T11:28:35+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/189/"
+    },
     {
       "id": 190,
       "title": "나랑드사이다 제로 345ml 24캔(타겟,6200원/무료)",
