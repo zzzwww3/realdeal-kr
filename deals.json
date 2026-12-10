@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 41,
+  "count": 42,
   "deals": [
+    {
+      "id": 268,
+      "title": "보스 QC 울트라 블루투스 헤드폰 2세대 체감가 42만원대 (무료/482,700원)",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "482,700원 무료배송 / 체감 427,873원",
+      "price_krw": 482700,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 보스 QC 울트라 2세대 즉시할인·캐시백 합산 42만원대\n• 쿠페이머니 결제 및 쿠팡캐시 5만원 후지급 조건 확인 필요",
+      "url": "https://link.coupang.com/a/jmEfpSMwWy",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "",
+      "published_at": "2026-12-10T17:16:27+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/268/"
+    },
     {
       "id": 378,
       "title": "데카트론 9,900원 이하 모음",
