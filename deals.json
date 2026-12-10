@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 55,
+  "count": 56,
   "deals": [
+    {
+      "id": 481,
+      "title": "한방순살족발(앞300g)+미니족(앞500g)+매콤소스(100g) (10,900원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "식품/생필품",
+      "effective_price": "10,900원 무료배송 / 고기 800g 기준 100g당 1,363원",
+      "price_krw": 10900,
+      "verdict": "바로 담을 수준",
+      "summary": "• 앞다리 순살 300g+미니족 500g+소스 구성 가성비 우수\n• 선착순 300명 한정이며 족발+수육 옵션은 12,900원",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755609",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/481.jpg",
+      "published_at": "2026-12-10T22:13:17+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/481/"
+    },
     {
       "id": 478,
       "title": "오울트리 바나나칩 60g 3+3봉 (10,500원/무료배송)",
