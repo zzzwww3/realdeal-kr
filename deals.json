@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 21,
+  "count": 22,
   "deals": [
+    {
+      "id": 180,
+      "title": "홀리데이 선착순 쿠폰 (10시/ 18시)",
+      "mall": "네이버쇼핑",
+      "category": "생활/기타",
+      "effective_price": "선착순 쿠폰 (본문 확인)",
+      "price_krw": null,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 네이버쇼핑 홀리데이 10시·18시 선착순 쿠폰 지급\n• 선착순 조기 소진 주의, 18시 타임 미리 대기 권장",
+      "url": "https://www.algumon.com/n/deal/1087164",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/180.webp",
+      "published_at": "2026-12-10T10:18:02+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/180/"
+    },
     {
       "id": 166,
       "title": "그래비트랙스 코어 스타터 (66,800원/무료)",
