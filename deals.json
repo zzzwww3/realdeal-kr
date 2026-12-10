@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 19,
+  "count": 20,
   "deals": [
+    {
+      "id": 160,
+      "title": "통영 생굴 1kg (9,880원/무료)",
+      "mall": "네이버멤버십",
+      "category": "식품/생필품",
+      "effective_price": "9,880원 무료배송 (네이버멤버십·알림쿠폰 적용가)",
+      "price_krw": 9880,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 제철 통영 생굴 1kg 1만원 이하, 리뷰 11만개 검증\n• 멤버십·알림쿠폰 조건 필수, 신선식품이라 빠른 섭취 권장",
+      "url": "https://m.site.naver.com/2mN2r",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/160.jpg",
+      "published_at": "2026-12-10T09:19:28+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/160/"
+    },
     {
       "id": 156,
       "title": "나이키 보메로 18 GORE-TEX",
