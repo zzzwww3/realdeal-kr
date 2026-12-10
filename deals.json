@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 38,
+  "count": 39,
   "deals": [
+    {
+      "id": 333,
+      "title": "트로피코 트릴로지",
+      "mall": "스팀",
+      "category": "게임/SW",
+      "effective_price": "2,360원 (스팀 디지털)",
+      "price_krw": 2360,
+      "verdict": "고전 시뮬레이션 소장용 추천",
+      "summary": "• 트로피코 1~3편 합본 2천원대 초저가 구성\n• 구작 그래픽·공식 한국어 미지원 참고 필요",
+      "url": "https://www.algumon.com/n/deal/1087128",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://www.algumon.com/assets/img/post-thumb.png?v=2",
+      "published_at": "2026-12-10T16:14:22+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/333/"
+    },
     {
       "id": 313,
       "title": "항아리반찬 낙지젓 1kg (16,100원/무배)",
