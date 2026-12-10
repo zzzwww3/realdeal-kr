@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 35,
+  "count": 36,
   "deals": [
+    {
+      "id": 277,
+      "title": "스페인산 삼겹살 500g 6팩 총 3kg (25,910원/무료)",
+      "mall": "지마켓",
+      "category": "식품/생필품",
+      "effective_price": "25,910원 무료배송 / 100g당 약 864원 (kg당 약 8,637원)",
+      "price_krw": 25910,
+      "verdict": "바로 담을 수준",
+      "summary": "• 스페인산 삼겹살 100g당 864원, 500g 소분 6팩 구성.\n• 3kg 대용량으로 냉동실 공간 확인 필요, 다인 가구 추천.",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755475",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/277.jpg",
+      "published_at": "2026-12-10T15:09:16+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/277/"
+    },
     {
       "id": 227,
       "title": "삼성 오디세이 32인치 S32DG700게이밍모니터",
