@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 28,
+  "count": 29,
   "deals": [
+    {
+      "id": 232,
+      "title": "포켓몬 30주년 어서와! 피카츄 라스트 에디션",
+      "mall": "네이버쇼핑",
+      "category": "생활/기타",
+      "effective_price": "78,000원 (배송비 본문 확인)",
+      "price_krw": 78000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 포켓몬 30주년 기념 라스트 에디션, 알구몬 실시간 랭킹 2위\n• 배송비·상세 구성 확인 필요, 포켓몬 한정판 수집가 추천",
+      "url": "https://www.algumon.com/n/deal/1087253",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://www.algumon.com/assets/img/post-thumb.png?v=2",
+      "published_at": "2026-12-10T12:32:32+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/232/"
+    },
     {
       "id": 248,
       "title": "메가커피 아메리카노 20%할인",
