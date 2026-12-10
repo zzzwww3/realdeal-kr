@@ -51,7 +51,7 @@
     {
       "id": 277,
       "title": "스페인산 삼겹살 500g 6팩 총 3kg (25,910원/무료)",
-      "mall": "지마켓",
+      "mall": "G마켓",
       "category": "식품/생필품",
       "effective_price": "25,910원 무료배송 / 100g당 약 864원 (kg당 약 8,637원)",
       "price_krw": 25910,
@@ -186,7 +186,7 @@
     {
       "id": 233,
       "title": "만석닭강정 순살 1.9 뼈 1.8 토스 2.5% 할인",
-      "mall": "토스",
+      "mall": "토스쇼핑",
       "category": "식품/생필품",
       "effective_price": "순살 18,525원 / 뼈 17,550원 (토스 2.5% 할인 적용 시, 배송비 확인 필요)",
       "price_krw": 19000,
@@ -216,7 +216,7 @@
     {
       "id": 190,
       "title": "나랑드사이다 제로 345ml 24캔(타겟,6200원/무료)",
-      "mall": "토스",
+      "mall": "토스쇼핑",
       "category": "식품/생필품",
       "effective_price": "6,200원 무료배송 / 체감 258원/캔",
       "price_krw": 6200,
@@ -291,7 +291,7 @@
     {
       "id": 160,
       "title": "통영 생굴 1kg (9,880원/무료)",
-      "mall": "네이버멤버십",
+      "mall": "네이버쇼핑",
       "category": "식품/생필품",
       "effective_price": "9,880원 무료배송 (네이버멤버십·알림쿠폰 적용가)",
       "price_krw": 9880,
@@ -426,7 +426,7 @@
     {
       "id": 70,
       "title": "국내산 왕족발 앞다리+뒷다리 세트 2.5kg (19,900원/3,000원)",
-      "mall": "네이버",
+      "mall": "네이버쇼핑",
       "category": "식품/생필품",
       "effective_price": "22,900원 배송비 포함 (100g당 916원) / 2세트 39,800원 무배",
       "price_krw": 19900,
@@ -441,7 +441,7 @@
     {
       "id": 21,
       "title": "Z-EDGE 모니터 260Hz IPS WQHD 2560x1440 1ms G27I2K (jpy 18,817 / 직배, 무배)",
-      "mall": "Amazon.jp",
+      "mall": "아마존JP",
       "category": "IT/가전",
       "effective_price": "18,817엔 (약 17~18만원대) 직배 무료배송",
       "price_krw": null,
@@ -471,7 +471,7 @@
     {
       "id": 81,
       "title": "미니 코지 룸 : Lo-Fi (데스크톱 유틸리티 앱)",
-      "mall": "Steam",
+      "mall": "스팀",
       "category": "게임/SW",
       "effective_price": "2,940원 (디지털 다운로드)",
       "price_krw": 2940,
@@ -531,7 +531,7 @@
     {
       "id": 66,
       "title": "국내산 파김치 2kg (9,400원/3,500원)",
-      "mall": "네이버",
+      "mall": "네이버쇼핑",
       "category": "식품/생필품",
       "effective_price": "12,900원 배송비 포함 / 체감 6,450원/kg",
       "price_krw": 9400,
@@ -546,7 +546,7 @@
     {
       "id": 25,
       "title": "iPad Pro 13인치 M5 256GB WIFI 스페이스 블랙 ($1084 / 미국내 무배)",
-      "mall": "Amazon.com",
+      "mall": "아마존",
       "category": "IT/가전",
       "effective_price": "$1,084 (미국내 무배) / 관부가세 포함 약 158만원대",
       "price_krw": 1517600,
@@ -561,7 +561,7 @@
     {
       "id": 19,
       "title": "애플 에어팟 5세대 $89",
-      "mall": "미아마존",
+      "mall": "아마존",
       "category": "IT/가전",
       "effective_price": "$89 (관부가세 면제 / 배대지 프로모션 시 무배)",
       "price_krw": 124600,
