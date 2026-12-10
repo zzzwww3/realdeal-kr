@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 45,
+  "count": 46,
   "deals": [
+    {
+      "id": 435,
+      "title": "풀무원 제대로 채운 김치왕만두 1.4kg 2개",
+      "mall": "쿠팡",
+      "category": "식품/생필품",
+      "effective_price": "15,070원 (배송비 확인 필요 / kg당 약 5,382원)",
+      "price_krw": 15070,
+      "verdict": "바로 담을 수준",
+      "summary": "• 총 2.8kg 대용량, 100g당 538원대 가성비 특가\n• 냉동실 공간 확보 및 와우 무료배송 여부 확인 필요",
+      "url": "https://link.coupang.com/a/jmKUK0Ie0O",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/435.webp",
+      "published_at": "2026-12-10T18:50:02+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/435/"
+    },
     {
       "id": 420,
       "title": "풀무원 제대로 채운 김치왕만두 (냉동), 1.4kg",
