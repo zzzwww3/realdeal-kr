@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 24,
+  "count": 25,
   "deals": [
+    {
+      "id": 190,
+      "title": "나랑드사이다 제로 345ml 24캔(타겟,6200원/무료)",
+      "mall": "토스",
+      "category": "식품/생필품",
+      "effective_price": "6,200원 무료배송 / 체감 258원/캔",
+      "price_krw": 6200,
+      "verdict": "조건 맞으면 역대가 추천",
+      "summary": "• 캔당 약 258원꼴로 평소 시세 대비 압도적 초특가\n• 토스 타겟 전용 딜이라 계정별 구매 가능 여부 확인 필요",
+      "url": "https://toss.shopping/t/570803210원",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/190.jpg",
+      "published_at": "2026-12-10T11:22:35+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/190/"
+    },
     {
       "id": 192,
       "title": "H&M ~50% 할인행사",
