@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 20,
+  "count": 21,
   "deals": [
+    {
+      "id": 166,
+      "title": "그래비트랙스 코어 스타터 (66,800원/무료)",
+      "mall": "11번가",
+      "category": "생활/기타",
+      "effective_price": "66,800원 무료배송",
+      "price_krw": 66800,
+      "verdict": "바로 담을 수준",
+      "summary": "• 코리아보드게임즈 정식 수입품, 6만원대 중반 준수한 할인가\n• 초등 선물·STEM 입문용 추천, 확장팩 추가 구매 고려 필요",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755382",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/166.jpg",
+      "published_at": "2026-12-10T09:51:18+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/166/"
+    },
     {
       "id": 160,
       "title": "통영 생굴 1kg (9,880원/무료)",
