@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 59,
+  "count": 60,
   "deals": [
+    {
+      "id": 525,
+      "title": "샤오미 미지아 스마트 대용량 가습기 2 4.5L",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "34,680원 (배송비 본문 확인)",
+      "price_krw": 34680,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 4.5L 대용량 상부급수·UV-C 살균 지원, 3만원대 중반 특가\n• 초음파식 특성상 정기 세척 필요, 국내 정발·와우배송 여부 확인",
+      "url": "https://link.coupang.com/a/jm5QbtdfCS",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/525.webp",
+      "published_at": "2026-12-10T23:42:51+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/525/"
+    },
     {
       "id": 515,
       "title": "SKT 평생알뜰요금제 통화300분/데이터8GB",
