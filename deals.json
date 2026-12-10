@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 33,
+  "count": 34,
   "deals": [
+    {
+      "id": 296,
+      "title": "KFC 치킨 올데이",
+      "mall": "KFC",
+      "category": "식품/생필품",
+      "effective_price": "행사 적용가 (본문 확인)",
+      "price_krw": null,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• KFC 치킨 1+1 혜택을 하루 종일 이용 가능한 행사\n• 행사 대상 메뉴·제외 매장 및 앱 주문 조건 확인 필요",
+      "url": "https://www.algumon.com/n/deal/1087350",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/296.webp",
+      "published_at": "2026-12-10T14:34:50+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/296/"
+    },
     {
       "id": 276,
       "title": "낫싱 cmf 클립 프로 이어폰",
