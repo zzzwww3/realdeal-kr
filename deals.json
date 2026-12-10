@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 42,
+  "count": 43,
   "deals": [
+    {
+      "id": 383,
+      "title": "한성 27인치 QHD mini LED 모니터 TFG27Q32PM1152ZMW",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "291,260원 (배송비 본문 확인)",
+      "price_krw": 291260,
+      "verdict": "바로 담을 수준",
+      "summary": "• 27인치 QHD 1152존 미니LED 모니터 29만원대 특가\n• 배송비·카드할인 조건 및 무결점 정책 구매 전 확인",
+      "url": "https://link.coupang.com/a/jmGcNbS0Cy",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/383.webp",
+      "published_at": "2026-12-10T17:44:04+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/383/"
+    },
     {
       "id": 268,
       "title": "보스 QC 울트라 블루투스 헤드폰 2세대 체감가 42만원대 (무료/482,700원)",
