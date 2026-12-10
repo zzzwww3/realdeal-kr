@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 39,
+  "count": 40,
   "deals": [
+    {
+      "id": 355,
+      "title": "애플 에어팟 5세대 $89",
+      "mall": "아마존",
+      "category": "IT/가전",
+      "effective_price": "$89 (관부가세 면제 / 아이포터 국민카드 시 배대지 무료)",
+      "price_krw": 124600,
+      "verdict": "바로 담을 수준",
+      "summary": "• ANC 지원 오픈형 에어팟 5세대 $89 특가\n• 배대지 필요, 국민카드 없으면 배송비 별도 발생",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=126998",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/355.png",
+      "published_at": "2026-12-10T16:37:39+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/355/"
+    },
     {
       "id": 333,
       "title": "트로피코 트릴로지",
