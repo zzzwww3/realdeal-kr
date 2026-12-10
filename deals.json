@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 54,
+  "count": 55,
   "deals": [
+    {
+      "id": 478,
+      "title": "오울트리 바나나칩 60g 3+3봉 (10,500원/무료배송)",
+      "mall": "네이버쇼핑",
+      "category": "식품/생필품",
+      "effective_price": "10,500원 무료배송 / 봉당 1,750원 (총 360g)",
+      "price_krw": 10500,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 필리핀 인기 바나나칩 6봉 무배 봉당 1,750원대\n• 60g 소용량 오리지널 단일맛, 가벼운 맥주 안주용",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755608",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/478.jpg",
+      "published_at": "2026-12-10T22:01:39+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/478/"
+    },
     {
       "id": 486,
       "title": "제로 초코파이 12입 336g 3개 (10,900원/무료)",
