@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 34,
+  "count": 35,
   "deals": [
+    {
+      "id": 227,
+      "title": "삼성 오디세이 32인치 S32DG700게이밍모니터",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "599,250원 (배송비 본문 확인)",
+      "price_krw": 599250,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 32인치 4K 144Hz IPS 스마트 게이밍 모니터 50만원대 후반\n• 네이버 적립·카드 할인 및 배송비 조건 본문 확인 필요",
+      "url": "https://www.algumon.com/n/deal/1087205",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://www.algumon.com/assets/img/post-thumb.png?v=2",
+      "published_at": "2026-12-10T14:41:22+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/227/"
+    },
     {
       "id": 296,
       "title": "KFC 치킨 올데이",
