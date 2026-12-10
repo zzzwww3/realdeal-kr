@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 29,
+  "count": 30,
   "deals": [
+    {
+      "id": 249,
+      "title": "50퍼 쿠폰",
+      "mall": "토스쇼핑",
+      "category": "생활/기타",
+      "effective_price": "50% 할인 쿠폰 (상품별 상이)",
+      "price_krw": null,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 토스쇼핑 50% 할인 쿠폰, 실시간 랭킹 4위 주목도\n• 최대 할인 한도 및 적용 가능 상품 조건 확인 필요",
+      "url": "https://www.algumon.com/n/deal/1087266",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/249.webp",
+      "published_at": "2026-12-10T13:04:10+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/249/"
+    },
     {
       "id": 232,
       "title": "포켓몬 30주년 어서와! 피카츄 라스트 에디션",
