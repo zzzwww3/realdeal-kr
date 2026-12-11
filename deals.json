@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 98,
+  "count": 99,
   "deals": [
+    {
+      "id": 882,
+      "title": "다이슨 스팟앤스크럽 Ai 로봇 청소기",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "862,120원 (배송비 본문 확인)",
+      "price_krw": 862120,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 다이슨 AI 로봇청소기 86만원대 쿠팡 실시간 특가\n• 와우회원·카드할인 조건 및 국내정발 AS 여부 확인 필요",
+      "url": "https://link.coupang.com/a/jovRfud9jw",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/882.webp",
+      "published_at": "2026-12-11T20:14:31+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/882/"
+    },
     {
       "id": 883,
       "title": "햇반 흑미/매일잡곡/현미쌀 24개 (26,900/무료스타배송)",
