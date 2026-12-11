@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 87,
+  "count": 88,
   "deals": [
+    {
+      "id": 778,
+      "title": "구글 기프트카드 5만원/10만원권",
+      "mall": "네이버쇼핑",
+      "category": "게임/SW",
+      "effective_price": "46,560원 (5만원권 기준 약 6.9% 할인)",
+      "price_krw": 46560,
+      "verdict": "바로 담을 수준",
+      "summary": "• 구글 기프트카드 5만원권 약 6.9% 할인, 네이버 적립 시 추가 절감\n• 발송 방식·옵션별 할인율 확인 필요, 인앱 결제·구독 이용자 추천",
+      "url": "https://www.algumon.com/n/deal/1088022",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/778.webp",
+      "published_at": "2026-12-11T16:53:29+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/778/"
+    },
     {
       "id": 766,
       "title": "소비기한 임박 초코 간식 트윅스500g + 120g + 스니커즈500g + 120g 세트 (17,010원/무료)",
