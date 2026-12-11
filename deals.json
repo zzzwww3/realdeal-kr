@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 104,
+  "count": 105,
   "deals": [
+    {
+      "id": 897,
+      "title": "초임계 식물성 알티지 오메가3 60캡슐 6박스 (58,900원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "식품/생필품",
+      "effective_price": "58,900원 무료배송 / 박스당 약 9,817원 (캡슐당 약 164원)",
+      "price_krw": 58900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 식물성 rTG 오메가3+비타민E 360캡슐, 박스당 9,817원대\n• 쿠폰 적용 필수, 브랜드 및 EPA+DHA 함량·유통기한 확인 필요",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755896",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/897.png",
+      "published_at": "2026-12-11T22:16:58+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/897/"
+    },
     {
       "id": 911,
       "title": "서울우유 멸균우유 1000ml 10개 (19,810원/무료) T멤버십 17,530원",
