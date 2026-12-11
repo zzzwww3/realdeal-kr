@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 92,
+  "count": 93,
   "deals": [
+    {
+      "id": 846,
+      "title": "삼성 갤럭시 버즈4 프로 SM-R640 블루투스 이어폰 액티브 노이즈 캔슬링",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "174,930원 (배송비 본문 확인)",
+      "price_krw": 174930,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 갤럭시 버즈4 프로 ANC 모델 17만원대 중반, 알구몬 실시간 5위\n• 배송비·결제할인 조건 및 국내 정품 여부 상세페이지 확인 필요",
+      "url": "https://www.algumon.com/n/deal/1088184",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/846.webp",
+      "published_at": "2026-12-11T18:09:02+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/846/"
+    },
     {
       "id": 771,
       "title": "믈레코비타 3.5% 우유, 1L, 12개",
