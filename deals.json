@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 97,
+  "count": 98,
   "deals": [
+    {
+      "id": 883,
+      "title": "햇반 흑미/매일잡곡/현미쌀 24개 (26,900/무료스타배송)",
+      "mall": "G마켓",
+      "category": "식품/생필품",
+      "effective_price": "26,900원 무료배송 (개당 약 1,121원)",
+      "price_krw": 26900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 잡곡·흑미·현미 햇반 24개 개당 1,121원 무료스타배송\n• CJ 중복쿠폰·5만원 이상 추가할인 적용 시 체감가 추가 하락",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755880",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/883.png",
+      "published_at": "2026-12-11T20:08:23+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/883/"
+    },
     {
       "id": 863,
       "title": "국내산 알배추 6통 (8,800원/무료)",
