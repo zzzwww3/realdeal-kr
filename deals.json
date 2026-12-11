@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 95,
+  "count": 96,
   "deals": [
+    {
+      "id": 870,
+      "title": "삼양 리마스터슬림 렌즈 3세트 (21mm / 28mm / 32mm) 소니 FE",
+      "mall": "기타",
+      "category": "IT/가전",
+      "effective_price": "169,500원 (배송비 2,500원 포함)",
+      "price_krw": 167000,
+      "verdict": "역대가 추천",
+      "summary": "• 소니 FE용 21·28·32mm 모듈형 초슬림 렌즈 3종 세트 특가\n• 조리개 F2.8~3.5 스냅용, 판매처·정품 보증 여부 확인 필요",
+      "url": "https://www.algumon.com/n/deal/1087890",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/870.webp",
+      "published_at": "2026-12-11T19:11:54+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/870/"
+    },
     {
       "id": 847,
       "title": "베이스어스 블루투스 이어폰 BP1 NC",
