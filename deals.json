@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 94,
+  "count": 95,
   "deals": [
+    {
+      "id": 847,
+      "title": "베이스어스 블루투스 이어폰 BP1 NC",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "21,900원 (배송비 본문 확인)",
+      "price_krw": 21900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 2만원대 초반 노이즈캔슬링 탑재 가성비 무선 이어폰\n• 배송비 유무 및 네이버페이 적립 혜택 적용 최종가 확인 필요",
+      "url": "https://www.algumon.com/n/deal/1088134",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://www.algumon.com/assets/img/post-thumb.png?v=2",
+      "published_at": "2026-12-11T19:04:54+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/847/"
+    },
     {
       "id": 853,
       "title": "맘스터치 8천원 할인 쿠폰",
