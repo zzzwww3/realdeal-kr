@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 96,
+  "count": 97,
   "deals": [
+    {
+      "id": 863,
+      "title": "국내산 알배추 6통 (8,800원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "식품/생필품",
+      "effective_price": "8,800원 무료배송 / 통당 약 1,467원",
+      "price_krw": 8800,
+      "verdict": "바로 담을 수준",
+      "summary": "• 국내산 알배추 통당 약 1,467원 무료배송, 마트 대비 저렴\n• 쿠폰 적용 필수, 6통 대용량이라 보관 여유 있는 가구 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755873",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/863.png",
+      "published_at": "2026-12-11T20:01:21+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/863/"
+    },
     {
       "id": 870,
       "title": "삼양 리마스터슬림 렌즈 3세트 (21mm / 28mm / 32mm) 소니 FE",
