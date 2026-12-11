@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 101,
+  "count": 102,
   "deals": [
+    {
+      "id": 895,
+      "title": "국내산 골드키위 실속 혼합과 2kg (9,570원/무료)",
+      "mall": "11번가",
+      "category": "식품/생필품",
+      "effective_price": "9,570원 무료배송 (kg당 4,785원 / T멤버십 8,520원)",
+      "price_krw": 9570,
+      "verdict": "바로 담을 수준",
+      "summary": "• 국내산 골드키위 kg당 4천원대, 2박스 구매 시 5kg 증정\n• 크기 섞인 실속 혼합과이며 쿠폰·페이할인 적용 필수",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755895",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/895.png",
+      "published_at": "2026-12-11T21:15:49+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/895/"
+    },
     {
       "id": 908,
       "title": "LEADJOY XENO Pro 무선 게임패드 컨트롤러 리드조이 제노 프로 충전독세트",
