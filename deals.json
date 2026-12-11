@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 103,
+  "count": 104,
   "deals": [
+    {
+      "id": 911,
+      "title": "서울우유 멸균우유 1000ml 10개 (19,810원/무료) T멤버십 17,530원",
+      "mall": "11번가",
+      "category": "식품/생필품",
+      "effective_price": "17,530원 무료배송 (T멤버십) / 팩당 1,753원",
+      "price_krw": 19810,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• T멤버십 적용 시 1000ml 팩당 1,753원 무료배송\n• 일반 카카오페이머니 결제 시 19,810원으로 메리트 낮음",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755907",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/911.jpg",
+      "published_at": "2026-12-11T22:10:28+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/911/"
+    },
     {
       "id": 912,
       "title": "이븐 리얼리티스 G2 스마트 AI 글래스 안경 글로벌버전 (847,276원/무료배송)",
