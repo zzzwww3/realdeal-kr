@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 91,
+  "count": 92,
   "deals": [
+    {
+      "id": 771,
+      "title": "믈레코비타 3.5% 우유, 1L, 12개",
+      "mall": "토스쇼핑",
+      "category": "식품/생필품",
+      "effective_price": "15,696원 (개당 1,308원) / 50% 쿠폰 시 6개 6,745원",
+      "price_krw": 1308,
+      "verdict": "바로 담을 수준",
+      "summary": "• 폴란드산 3.5% 멸균우유 1L당 1,308원으로 가성비 우수\n• 50% 쿠폰 미사용 시 6개 옵션(개당 1,124원) 선택 유리",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755800",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/771.jpg",
+      "published_at": "2026-12-11T18:02:07+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/771/"
+    },
     {
       "id": 820,
       "title": "루미 레이싱콕핏레볼루션 2종 예약",
