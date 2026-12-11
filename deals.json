@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 88,
+  "count": 90,
   "deals": [
+    {
+      "id": 785,
+      "title": "레노버 리전 패드 Y700 인피니트 무극 8.4인치 게이밍 태블릿 12+256GB 관부가세 포함",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "875,000원 (관부가세 포함, 배송비 본문 확인)",
+      "price_krw": 875000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 관부가세 포함 8.4인치 게이밍 태블릿 12+256GB 구성\n• 직구 특성상 배송비·롬 버전 및 국내 AS 불가 여부 확인 필요",
+      "url": "https://www.algumon.com/n/deal/1088023",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/785.webp",
+      "published_at": "2026-12-11T17:01:10+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/785/"
+    },
+    {
+      "id": 790,
+      "title": "VXE 드래곤플라이 R1 SE+",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "20,900원 (배송비 본문 확인)",
+      "price_krw": 20900,
+      "verdict": "가성비 입문 추천",
+      "summary": "• PAW3395 SE 탑재 55g 초경량 무선 마우스 특가\n• 로켓배송·직구 여부 및 옵션별 가격 변동 확인 필요",
+      "url": "https://link.coupang.com/a/johY7tNYR2",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/790.webp",
+      "published_at": "2026-12-11T17:00:25+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/790/"
+    },
     {
       "id": 778,
       "title": "구글 기프트카드 5만원/10만원권",
