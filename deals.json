@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 105,
+  "count": 106,
   "deals": [
+    {
+      "id": 917,
+      "title": "두유제조기 대용량 1200ml 한글 메뉴판+설명서(21,900원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "21,900원 무료배송 (삼성카드 할인 시)",
+      "price_krw": 21900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 1200ml 대용량·한글 메뉴판 포함, 2만원 초반대 가성비\n• 삼성카드 결제 필수, 초반 5분간 분쇄 소음 감안 필요",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755915",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/917.png",
+      "published_at": "2026-12-11T23:05:34+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/917/"
+    },
     {
       "id": 897,
       "title": "초임계 식물성 알티지 오메가3 60캡슐 6박스 (58,900원/무료)",
