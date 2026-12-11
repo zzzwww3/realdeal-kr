@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 100,
+  "count": 101,
   "deals": [
+    {
+      "id": 908,
+      "title": "LEADJOY XENO Pro 무선 게임패드 컨트롤러 리드조이 제노 프로 충전독세트",
+      "mall": "네이버쇼핑",
+      "category": "게임/SW",
+      "effective_price": "30,330원 (배송비 본문 확인)",
+      "price_krw": 30330,
+      "verdict": "바로 담을 수준",
+      "summary": "• 충전독 포함 무선 게임패드 3만원대 초반 가성비 구성\n• 배송비 여부 및 쿠폰·적립 조건 본문 확인 필요",
+      "url": "https://www.algumon.com/n/deal/1087905",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/908.webp",
+      "published_at": "2026-12-11T21:09:25+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/908/"
+    },
     {
       "id": 848,
       "title": "HACCP인증 당일제조 국내산 전라도 총각김치 5kg",
