@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 107,
+  "count": 108,
   "deals": [
+    {
+      "id": 910,
+      "title": "국내산 깍두기 2kg (6,610원/무료)",
+      "mall": "11번가",
+      "category": "식품/생필품",
+      "effective_price": "6,610원 무료배송 / 체감 3,305원/kg",
+      "price_krw": 6610,
+      "verdict": "바로 담을 수준",
+      "summary": "• 국내산 깍두기 kg당 3,305원 무배, 후기 370여 개\n• 쿠폰·할인 적용 조건 확인 필요, 국밥·집밥 반찬용 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755908",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/910.jpg",
+      "published_at": "2026-12-11T23:17:46+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/910/"
+    },
     {
       "id": 921,
       "title": "소니 WH-1000XM6 노이즈캔슬링 헤드폰+신세계상품권 5만원증정(체감가 34만원대)",
