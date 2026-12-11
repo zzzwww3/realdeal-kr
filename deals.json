@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 102,
+  "count": 103,
   "deals": [
+    {
+      "id": 912,
+      "title": "이븐 리얼리티스 G2 스마트 AI 글래스 안경 글로벌버전 (847,276원/무료배송)",
+      "mall": "카카오쇼핑",
+      "category": "IT/가전",
+      "effective_price": "847,276원 무료배송",
+      "price_krw": 847276,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 카메라·스피커 없는 일상형 AI 글래스, 번역·프롬프터·요약 지원\n• 글로벌버전이라 정발 대비 AS 조건과 도수 렌즈 비용 확인 필요",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755910",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/912.jpg",
+      "published_at": "2026-12-11T22:04:14+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/912/"
+    },
     {
       "id": 895,
       "title": "국내산 골드키위 실속 혼합과 2kg (9,570원/무료)",
