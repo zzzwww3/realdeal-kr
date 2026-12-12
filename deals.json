@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 155,
+  "count": 156,
   "deals": [
+    {
+      "id": 1145,
+      "title": "노르웨이 생연어 1kg (28,850원/무료)",
+      "mall": "11번가",
+      "category": "식품/생필품",
+      "effective_price": "28,850원 무료배송 / 100g당 2,885원",
+      "price_krw": 28850,
+      "verdict": "바로 담을 수준",
+      "summary": "• 슈페리얼 노르웨이 생연어 1kg 2만원대 후반, 100g당 2,885원꼴\n• 통필렛 제품으로 직접 손질 필요, 생물 특성상 수령 후 빠른 섭취 권장",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756057",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/1145.jpg",
+      "published_at": "2026-12-12T23:37:02+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/1145/"
+    },
     {
       "id": 1136,
       "title": "GU 엔가 패디드 워크 코트",
