@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 144,
+  "count": 145,
   "deals": [
+    {
+      "id": 1109,
+      "title": "리츠 샌드위치 크래커, 864g",
+      "mall": "쿠팡",
+      "category": "식품/생필품",
+      "effective_price": "11,410원 (100g당 약 1,321원 / 배송비 확인 필요)",
+      "price_krw": 11410,
+      "verdict": "바로 담을 수준",
+      "summary": "• 864g 대용량 기준 100g당 약 1,321원으로 특가 수준.\n• 와우 무료배송 여부 및 맛(치즈·초코 등) 옵션 확인 필요.",
+      "url": "https://link.coupang.com/a/jqat6FToSy",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/1109.webp",
+      "published_at": "2026-12-12T20:10:39+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/1109/"
+    },
     {
       "id": 1096,
       "title": "도루코 페이스7 면도날세트 10입+메가커피 쿠폰 (18,430원/무료)",
