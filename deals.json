@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 81,
+  "count": 82,
   "deals": [
+    {
+      "id": 1596,
+      "title": "LED 차이슨 BLDC 13단계 온도조절 드라이기(31,900원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "31,900원 무료배송 (삼성·NH카드 할인 적용 시)",
+      "price_krw": 31900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• BLDC 모터·13단계 온도조절·냉온풍 순환 지원\n• 삼성·NH카드 결제 조건, 가성비 드라이기 입문용 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756217",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/1596.png",
+      "published_at": "2026-12-13T22:46:18+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/1596/"
+    },
     {
       "id": 1590,
       "title": "포켓몬스터 스위치2 포켓몬스터 ZA 합본팩",
