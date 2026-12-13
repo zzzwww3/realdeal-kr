@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 177,
+  "count": 178,
   "deals": [
+    {
+      "id": 1252,
+      "title": "아수스 프로아트 PX13",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "6,373,280원 (배송비 본문 확인)",
+      "price_krw": 6373280,
+      "verdict": "패스 권장",
+      "summary": "• 아수스 프로아트 PX13 쿠팡 등록가 기준 637만원대.\n• 세부 스펙·할인 근거 불명확하고 체감가 과도해 메리트 부족.",
+      "url": "https://link.coupang.com/a/jrrHXgPji0",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://www.algumon.com/assets/img/post-thumb.png?v=2",
+      "published_at": "2026-12-13T14:39:13+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/1252/"
+    },
     {
       "id": 1233,
       "title": "스케쳐스 슬립인스 럭스폼 방한화",
