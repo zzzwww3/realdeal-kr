@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 79,
+  "count": 80,
   "deals": [
+    {
+      "id": 1316,
+      "title": "갤럭시탭 S10 플러스 WiFi 256GB (971,880/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "971,880원 무료배송 / 적립·멤버십 포함 체감 약 87만원대",
+      "price_krw": 971880,
+      "verdict": "바로 담을 수준",
+      "summary": "• 갤럭시탭 S10+ WiFi 256GB 적립 포함 체감 87만원대\n• 주말특가 하루 한정, 멤버십·적립 조건 확인 필요",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756186",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/1316.png",
+      "published_at": "2026-12-13T20:01:01+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/1316/"
+    },
     {
       "id": 1314,
       "title": "휴대폰 에어캡슐 범퍼 젤리케이스 3개 (3,900원/무료)",
