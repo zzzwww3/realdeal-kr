@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 180,
+  "count": 181,
   "deals": [
+    {
+      "id": 1249,
+      "title": "미늄 수압상승 다기능 샤워기 헤드 필터 5개 (12,900원/무료)",
+      "mall": "쿠팡",
+      "category": "생활/기타",
+      "effective_price": "12,900원 무료배송 (헤드 + 필터 5개)",
+      "price_krw": 12900,
+      "verdict": "패스 권장",
+      "summary": "• 5가지 분사 모드와 온오프 버튼, 필터 5개 포함 구성\n• 유사 OEM 제품 상시가 수준이며 홍보성 문구 주의 필요",
+      "url": "https://link.coupang.com/a/jrwpItTfR6",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/1249.jpg",
+      "published_at": "2026-12-13T15:45:06+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/1249/"
+    },
     {
       "id": 1253,
       "title": "미늄 수압상승 다기능 샤워기 헤드 필터",
