@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 78,
+  "count": 79,
   "deals": [
+    {
+      "id": 1314,
+      "title": "휴대폰 에어캡슐 범퍼 젤리케이스 3개 (3,900원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "3,900원 무료배송 (개당 1,300원)",
+      "price_krw": 3900,
+      "verdict": "바로 담을 수준",
+      "summary": "• 에어캡슐 범퍼 젤리케이스 3개 3,900원, 개당 1,300원꼴\n• 아이폰·갤럭시 기종별 선택 가능, 카드케이스 3개 4,900원",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756185",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/1314.jpg",
+      "published_at": "2026-12-13T19:55:17+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/1314/"
+    },
     {
       "id": 1284,
       "title": "5L 대용량 가열식 가습기 자동세척 리모컨형 (51,970원/무료)",
