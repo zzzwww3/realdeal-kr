@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 82,
+  "count": 83,
   "deals": [
+    {
+      "id": 2189,
+      "title": "차이슨 LED BLDC 13단계 온도조절 드라이기",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "31,900원 (배송비 본문 확인)",
+      "price_krw": 31900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• BLDC 모터·13단계 온도조절 드라이기 3만원 초반대\n• 배송비·A/S 조건 확인 필요, 가성비 드라이기 입문용",
+      "url": "https://www.algumon.com/n/deal/1089109",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/2189.webp",
+      "published_at": "2026-12-13T23:34:51+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/2189/"
+    },
     {
       "id": 1596,
       "title": "LED 차이슨 BLDC 13단계 온도조절 드라이기(31,900원/무료)",
