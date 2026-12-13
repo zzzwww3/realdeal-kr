@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 80,
+  "count": 81,
   "deals": [
+    {
+      "id": 1590,
+      "title": "포켓몬스터 스위치2 포켓몬스터 ZA 합본팩",
+      "mall": "29CM",
+      "category": "게임/SW",
+      "effective_price": "90,000원 (배송비 본문 확인)",
+      "price_krw": 90000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 스위치2 포켓몬스터 ZA 합본팩 9만원, 루리웹 인기 딜.\n• 배송비 및 합본 구성품·쿠폰 적용 조건 상세페이지 확인 필요.",
+      "url": "https://www.algumon.com/n/deal/1088948",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://www.algumon.com/assets/img/post-thumb.png?v=2",
+      "published_at": "2026-12-13T22:40:11+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/1590/"
+    },
     {
       "id": 1316,
       "title": "갤럭시탭 S10 플러스 WiFi 256GB (971,880/무료)",
