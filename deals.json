@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 186,
+  "count": 187,
   "deals": [
+    {
+      "id": 1290,
+      "title": "Apple 2026 애플워치 시리즈 12",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "519,900원 (배송비 본문 확인)",
+      "price_krw": 519900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 2026년형 애플워치 시리즈 12 51만 원대 특가\n• 케이스 크기·셀룰러 여부 및 카드 할인 조건 확인",
+      "url": "https://link.coupang.com/a/jrFctKiVR6",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/1290.webp",
+      "published_at": "2026-12-13T17:48:05+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/1290/"
+    },
     {
       "id": 1261,
       "title": "국내산 통영 생굴 3kg (24,980원/무료)",
