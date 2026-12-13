@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 76,
+  "count": 77,
   "deals": [
+    {
+      "id": 1309,
+      "title": "아수스 프로아트 PX13 128GB/1TB(6,373,280/0)",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "6,373,280원 무료배송",
+      "price_krw": 6373280,
+      "verdict": "패스 권장",
+      "summary": "• 아수스 프로아트 PX13 128GB/1TB 모델 637만원대\n• 초고가 전문 작업용, 정가 대비 할인 메리트 불명확",
+      "url": "https://link.coupang.com/a/jrJVChuorA",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/1309.webp",
+      "published_at": "2026-12-13T18:54:22+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/1309/"
+    },
     {
       "id": 1275,
       "title": "머이크론 마이크론 t710 2tb 로켓직구",
