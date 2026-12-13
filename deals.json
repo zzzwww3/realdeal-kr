@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 188,
+  "count": 189,
   "deals": [
+    {
+      "id": 1281,
+      "title": "더단백 커피맛 9개 (타겟)",
+      "mall": "토스쇼핑",
+      "category": "식품/생필품",
+      "effective_price": "850원 (개당 약 94원 / 배송비 확인 필요)",
+      "price_krw": 850,
+      "verdict": "조건 맞으면 바로 담을 수준",
+      "summary": "• 더단백 9개 개당 약 94원 수준의 압도적 초특가.\n• 토스쇼핑 타겟 대상자 한정 딜로 적용 여부·배송비 확인 필수.",
+      "url": "https://www.algumon.com/n/deal/1088941",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/1281.webp",
+      "published_at": "2026-12-13T18:00:10+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/1281/"
+    },
     {
       "id": 1275,
       "title": "머이크론 마이크론 t710 2tb 로켓직구",
