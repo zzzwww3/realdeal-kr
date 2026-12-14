@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 99,
+  "count": 101,
   "deals": [
+    {
+      "id": 12580,
+      "title": "삼성 Neo QLED 75인치 TV KQ75QNH70AFXKR 스탠드 (1,643,170원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "1,643,170원 무료배송 / 네멤·상품권 포함 체감가 하락",
+      "price_krw": 1643170,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 삼성 Neo QLED 75인치 스탠드 설치 포함 164만원대\n• 15%+8% 쿠폰·카드 8% 및 리뷰·상품권 조건 확인",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756362",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/12580.jpg",
+      "published_at": "2026-12-14T16:00:56+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/12580/"
+    },
+    {
+      "id": 12692,
+      "title": "아이패드 미니 7세대 WIFI 128GB (899,120/국민카드 홀리데이 쿠폰 적용시, 768,740원)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "768,740원 (국민카드 홀리데이 쿠폰 적용시 / 배송 본문 확인)",
+      "price_krw": 768740,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 아이패드 미니 7세대 128GB Wi-Fi, 쿠폰가 768,740원\n• 국민카드 홀리데이 쿠폰 적용 조건, 배송비 본문 확인",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756365",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/12692.png",
+      "published_at": "2026-12-14T16:00:39+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/12692/"
+    },
     {
       "id": 12360,
       "title": "라이젠7 9800X3D RAM_32GB SSD_1TB 조립PC 반본체 (1,618,250/무료)",
