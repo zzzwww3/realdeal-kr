@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 103,
+  "count": 104,
   "deals": [
+    {
+      "id": 13516,
+      "title": "프롭스 PD 고속충전 10000mAh 기내반입 보조배터리(9,900원/3,000원)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "9,900원",
+      "price_krw": 9900,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (뽐뿌 검증 피드).\n• C타입,8핀 기본 장착된 빌트인이고22.5W입니다 기내반입 가능하고작아서 휴...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756394",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/13516.jpg",
+      "published_at": "2026-12-14T17:16:41+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/13516/"
+    },
     {
       "id": 11811,
       "title": "란센 클린봇 충전식 무선 로봇청소기 (19,900원/무료)",
