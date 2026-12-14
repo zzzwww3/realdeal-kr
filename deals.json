@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 108,
+  "count": 109,
   "deals": [
+    {
+      "id": 14095,
+      "title": "유튜브구독 180원",
+      "mall": "네이버쇼핑",
+      "category": "게임/SW",
+      "effective_price": "180원",
+      "price_krw": 180,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (루리웹 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109869",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/14095.webp",
+      "published_at": "2026-12-14T19:11:23+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/14095/"
+    },
     {
       "id": 14175,
       "title": "미개통 단순개봉, 삼성전자 갤럭시 S25 FE, 256GB, 색상랜덤, 1개(799000/무료)",
