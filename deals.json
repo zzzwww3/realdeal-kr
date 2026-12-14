@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 112,
+  "count": 113,
   "deals": [
+    {
+      "id": 15441,
+      "title": "와이즈랩 가열식 가습기 6L (29,900원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "29,900원 무료배송 (리뷰 적립 500원 시 체감 29,400원)",
+      "price_krw": 29900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 6L 복합식 가열 가습기, 최대 20시간 사용, 29,900원\n• 리뷰 적립 500원 조건, 가열식이라 전기요금·관리 고려",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756468",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/15441.jpg",
+      "published_at": "2026-12-14T20:27:51+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/15441/"
+    },
     {
       "id": 14976,
       "title": "마샬 액톤3 블루투스 스피커 ($149.99/무배)",
