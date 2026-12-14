@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 89,
+  "count": 90,
   "deals": [
+    {
+      "id": 8191,
+      "title": "HP OMEN 16인치 게이밍노트북",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "1,614,150원 (배송비 본문 확인)",
+      "price_krw": 1614150,
+      "verdict": "패스 권장",
+      "summary": "• HP OMEN 16인치 게이밍노트북 161만원대\n• CPU·GPU 등 세부 스펙과 할인율 정보 누락",
+      "url": "https://link.coupang.com/a/jsXWACJRIW",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/8191.webp",
+      "published_at": "2026-12-14T12:37:43+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/8191/"
+    },
     {
       "id": 9635,
       "title": "MSI MP273W 27인치 IPS 144Hz 화이트 무결점 모니터 (125,550원/무료)",
