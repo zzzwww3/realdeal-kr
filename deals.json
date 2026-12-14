@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 106,
+  "count": 107,
   "deals": [
+    {
+      "id": 13956,
+      "title": "LG 휘센 20L 제습기 DQ205PBBC 블루 1등급 (388,860원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "388,860원 / 무료배송",
+      "price_krw": 388860,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 20리터, 자동건조, 연속배수 지원합니다.라이브 적립 포함 체감 36만원대이...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756413",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/13956.jpg",
+      "published_at": "2026-12-14T18:21:55+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/13956/"
+    },
     {
       "id": 14066,
       "title": "한경희 대용량 4L 저소음 초음파 가습기 (23,940원/무료)",
