@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 104,
+  "count": 105,
   "deals": [
+    {
+      "id": 13790,
+      "title": "삼양옵틱스 리마스터슬림 렌즈 3세트 소니FE (167,000원/무배)",
+      "mall": "컴퓨존",
+      "category": "IT/가전",
+      "effective_price": "167,000원 / 무료배송",
+      "price_krw": 167000,
+      "verdict": "주목할 특가",
+      "summary": "• 컴퓨존 등록 특가 (뽐뿌 검증 피드).\n• 소니 FE 바디 모델이고무게는 가볍고 조리개가 좀 아쉬운 정도?그래도 이가격...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756407",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/13790.jpg",
+      "published_at": "2026-12-14T18:04:30+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/13790/"
+    },
     {
       "id": 13516,
       "title": "프롭스 PD 고속충전 10000mAh 기내반입 보조배터리(9,900원/3,000원)",
