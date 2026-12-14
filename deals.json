@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 83,
+  "count": 84,
   "deals": [
+    {
+      "id": 9396,
+      "title": "필립스 2200 라떼클래식 전자동 커피머신 EP2220/13 (287,370원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "287,370원 무료배송 / 스마일캐시 적립 체감 267,370원",
+      "price_krw": 287370,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 필립스 2200 전자동 커피머신, 체감 26만원대+원두 증정\n• 스마일카드 할인 및 라이브 방송 중 구매 적립 조건 필수",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756279",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/9396.jpg",
+      "published_at": "2026-12-14T10:30:28+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/9396/"
+    },
     {
       "id": 2189,
       "title": "차이슨 LED BLDC 13단계 온도조절 드라이기",
