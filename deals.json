@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 102,
+  "count": 103,
   "deals": [
+    {
+      "id": 11811,
+      "title": "란센 클린봇 충전식 무선 로봇청소기 (19,900원/무료)",
+      "mall": "T딜",
+      "category": "IT/가전",
+      "effective_price": "19,900원 / 무료배송",
+      "price_krw": 19900,
+      "verdict": "주목할 특가",
+      "summary": "• T딜 등록 특가 (뽐뿌 검증 피드).\n• 블랙 화이트 중에서 고를 수 있습니다가성비 서브용으로 쓰기 적당할 것 같고 ...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756350",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/11811.jpg",
+      "published_at": "2026-12-14T17:05:23+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/11811/"
+    },
     {
       "id": 13295,
       "title": "오엘라 퓨어덴트 WF01 휴대용 구강세정기 (24,340원/무배)",
