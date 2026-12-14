@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 87,
+  "count": 89,
   "deals": [
+    {
+      "id": 9635,
+      "title": "MSI MP273W 27인치 IPS 144Hz 화이트 무결점 모니터 (125,550원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "125,550원 / 무료배송",
+      "price_krw": 125550,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 등록 특가 (뽐뿌 검증 피드).\n• 프리싱크와 베사홀도 지원해서 사무용이나 가벼운 게이밍용으로 괜찮네요적립 및 ...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756286",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/9635.jpg",
+      "published_at": "2026-12-14T11:39:14+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/9635/"
+    },
+    {
+      "id": 9995,
+      "title": "ATK A9 Ultimate+ 잠자리 무선마우스 8K 얼티메이트+ 마스터 (54,530/무배)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "54,530원 / 무료배송",
+      "price_krw": 54530,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 홀리데이+세일 연말 쇼핑 찬스선물부터 홈파티까지, 홀리데이 특가 혜택!htt...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756301",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/9995.png",
+      "published_at": "2026-12-14T11:39:04+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/9995/"
+    },
     {
       "id": 9930,
       "title": "[1+1] 국산 납작멀티탭 과부하차단 고용량 무배 모음 종류다양 (3,780원~/무료)",
