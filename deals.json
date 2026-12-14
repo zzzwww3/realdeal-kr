@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 95,
+  "count": 96,
   "deals": [
+    {
+      "id": 12031,
+      "title": "삼성 Neo QLED AI TV 65인치 KQ65QNH70AFXKR (1,293,260원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "1,293,260원 무료배송 / 적립·상품권 체감 약 124만원",
+      "price_krw": 1293260,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 삼성 Neo QLED 65인치 AI TV 체감가 약 124만원\n• 홀리데이 쿠폰·앱결제·네이버멤버십·라이브 상품권 조건",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756353",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/12031.jpg",
+      "published_at": "2026-12-14T14:48:50+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/12031/"
+    },
     {
       "id": 10216,
       "title": "애플워치 11 셀룰러 내추럴 티타늄, 42mm, 스톤 그레이 스포츠밴드 S/M (630,950원/무료)",
