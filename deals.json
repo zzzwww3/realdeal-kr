@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 101,
+  "count": 102,
   "deals": [
+    {
+      "id": 13295,
+      "title": "오엘라 퓨어덴트 WF01 휴대용 구강세정기 (24,340원/무배)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "24,340원 / 무료배송",
+      "price_krw": 24340,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 등록 특가 (뽐뿌 검증 피드).\n• 수압쎄서 세정 잘되고 노즐 3가지 있습니다. 포토리뷰 작성시 네이버페이 3천...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756377",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/13295.jpg",
+      "published_at": "2026-12-14T16:59:16+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/13295/"
+    },
     {
       "id": 12580,
       "title": "삼성 Neo QLED 75인치 TV KQ75QNH70AFXKR 스탠드 (1,643,170원/무료)",
