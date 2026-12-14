@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 109,
+  "count": 110,
   "deals": [
+    {
+      "id": 14560,
+      "title": "이노크아든 2단진공 흡착 스팀 다리미 (58,900/무료배송))",
+      "mall": "토스쇼핑",
+      "category": "IT/가전",
+      "effective_price": "58,900원 무료배송",
+      "price_krw": 58900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 이노크아든 2단 진공 흡착 스팀다리미, 58,900원 무료배송\n• 역대가 근거 불명확, 사용자 후기 1건뿐. 가격 비교 후 구매",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756440",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/14560.jpg",
+      "published_at": "2026-12-14T19:27:30+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/14560/"
+    },
     {
       "id": 14095,
       "title": "유튜브구독 180원",
