@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 113,
+  "count": 115,
   "deals": [
+    {
+      "id": 22927,
+      "title": "UtechSmart 에어스트레이트 멀티고데기 헤어드라이기(63,200원/무료)",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "63,200원 무료배송",
+      "price_krw": 63200,
+      "verdict": "패스 권장",
+      "summary": "• 상시 실구매가 6만원대 수준의 중국산 에어스트레이트 고데기\n• 뚜렷한 할인 메리트가 없고 바이럴성 홍보가 많아 구매 비추천",
+      "url": "https://link.coupang.com/a/jukIueaUPA",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/22927.jpg",
+      "published_at": "2026-12-15T08:26:03+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/22927/"
+    },
+    {
+      "id": 22932,
+      "title": "아이폰 17 프로 256G (1,530,450원, 무배)",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "1,530,450원 무료배송",
+      "price_krw": 1530450,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 출고가 179만원 대비 약 14.5% 할인된 자급제 256GB 모델\n• 쿠팡 와우회원·특정 카드 즉시할인 및 색상별 재고 확인 필요",
+      "url": "https://link.coupang.com/a/jukGTyGTIW",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/22932.png",
+      "published_at": "2026-12-15T08:24:31+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/22932/"
+    },
     {
       "id": 15441,
       "title": "와이즈랩 가열식 가습기 6L (29,900원/무료)",
