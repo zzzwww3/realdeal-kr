@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 110,
+  "count": 111,
   "deals": [
+    {
+      "id": 15000,
+      "title": "아이폰 17 pro (1,360,390원/배송비 무료) - wow쿠폰, 하나카드",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "1,360,390원 무료배송 (wow쿠폰+하나카드 적용가) / 하나카드 없으면 약 1,460,000원",
+      "price_krw": 1360390,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 아이폰 17 Pro 쿠팡 1,360,390원, 무료배송, 재고 소진성 최저가 언급\n• 하나카드 결제 필수, 미보유 시 약 146만원이며 wow 회원 쿠폰 필요",
+      "url": "https://link.coupang.com/a/jtuh4l3yO4",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/15000.png",
+      "published_at": "2026-12-14T20:10:31+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/15000/"
+    },
     {
       "id": 14560,
       "title": "이노크아든 2단진공 흡착 스팀 다리미 (58,900/무료배송))",
