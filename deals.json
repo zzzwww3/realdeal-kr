@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 98,
+  "count": 99,
   "deals": [
+    {
+      "id": 12360,
+      "title": "라이젠7 9800X3D RAM_32GB SSD_1TB 조립PC 반본체 (1,618,250/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "1,618,250원 무료배송 (쿠폰·카드 적용)",
+      "price_krw": 1618250,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 9800X3D·32GB·1TB 반본체 161만원대\n• GPU 미포함·보급형 보드, 쿠폰·카드 필요",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756359",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/12360.jpg",
+      "published_at": "2026-12-14T15:54:12+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/12360/"
+    },
     {
       "id": 10491,
       "title": "클린스테이션 무선청소기 HA-220BL-CST (147,600원/무료)",
