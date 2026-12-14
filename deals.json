@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 105,
+  "count": 106,
   "deals": [
+    {
+      "id": 14066,
+      "title": "한경희 대용량 4L 저소음 초음파 가습기 (23,940원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "23,940원 / 무료배송",
+      "price_krw": 23940,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 등록 특가 (뽐뿌 검증 피드).\n• 4L 대용량 수조에 25dB 저소음 가습기 입니다최대 40시간 연속사용 가능...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756423",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/14066.jpg",
+      "published_at": "2026-12-14T18:10:38+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/14066/"
+    },
     {
       "id": 13790,
       "title": "삼양옵틱스 리마스터슬림 렌즈 3세트 소니FE (167,000원/무배)",
