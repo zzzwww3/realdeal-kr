@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 84,
+  "count": 86,
   "deals": [
+    {
+      "id": 9480,
+      "title": "알람받기 100원",
+      "mall": "네이버쇼핑",
+      "category": "게임/SW",
+      "effective_price": "100원",
+      "price_krw": 100,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (루리웹 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109861",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/9480.webp",
+      "published_at": "2026-12-14T10:37:33+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/9480/"
+    },
+    {
+      "id": 9456,
+      "title": "필립스 2200 라떼클래식 전자동 커피머신 EP2220/13 + 먼스원두증정 (287,370원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "287,370원 / 무료배송",
+      "price_krw": 287370,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 등록 특가 (뽐뿌 검증 피드).\n• 라이브 특가로 스카 할인 받으시면 287,370원입니다방송 중 구매 시 스마...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756279",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/9456.jpg",
+      "published_at": "2026-12-14T10:37:21+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/9456/"
+    },
     {
       "id": 9396,
       "title": "필립스 2200 라떼클래식 전자동 커피머신 EP2220/13 (287,370원/무료)",
