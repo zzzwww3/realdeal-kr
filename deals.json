@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 119,
+  "count": 120,
   "deals": [
+    {
+      "id": 26932,
+      "title": "애플 에어팟맥스2 스타라이트/636,210(카드,맴버십은 추가할인)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "636,210원 (카드·네이버 멤버십 적용 시 추가 체감 할인)",
+      "price_krw": null,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• USB-C 탑재 에어팟 맥스 정가(76.9만) 대비 약 17% 할인가\n• 색상 스타라이트 한정, 카드·멤버십 적용 여부 결제 전 확인 필요",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109891",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/26932.webp",
+      "published_at": "2026-12-15T14:25:25+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/26932/"
+    },
     {
       "id": 24653,
       "title": "삼성공식파트너 LUNA 포터블 블루투스 스피커 루나(94,900원/무료)",
