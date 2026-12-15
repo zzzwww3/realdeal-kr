@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 118,
+  "count": 119,
   "deals": [
+    {
+      "id": 24653,
+      "title": "삼성공식파트너 LUNA 포터블 블루투스 스피커 루나(94,900원/무료)",
+      "mall": "오늘의집",
+      "category": "IT/가전",
+      "effective_price": "94,900원 무료배송",
+      "price_krw": 94900,
+      "verdict": "바로 담을 수준",
+      "summary": "• 출고가 14.9만 대비 약 36% 할인, 40W 출력·IP67 방수 방진 지원\n• 전용 앱 EQ 미지원 및 SBC 코덱 한정, 실내외 포터블 입문용 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756585",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/24653.jpg",
+      "published_at": "2026-12-15T11:07:50+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/24653/"
+    },
     {
       "id": 24584,
       "title": "스틸시리즈 Apex Pro TKL 2023 자석축 키보드 (121,800원/무료)",
