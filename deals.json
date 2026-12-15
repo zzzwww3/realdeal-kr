@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 132,
+  "count": 133,
   "deals": [
+    {
+      "id": 30806,
+      "title": "앤커 사운드코어 리버티 5 프로 무선 블루투스 이어폰 (161,514원/무료)",
+      "mall": "카카오쇼핑",
+      "category": "IT/가전",
+      "effective_price": "161,514원 무료배송",
+      "price_krw": 161514,
+      "verdict": "역대가 추천",
+      "summary": "• 통상 20만원 초반대 대비 약 20% 저렴한 16만원대, 2년 무상보증·ANC·멀티포인트\n• 카카오선물하기 라이브 행사 가격, 통화 품질과 실시간 통역 중시하는 사용자 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756760",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/30806.jpg",
+      "published_at": "2026-12-15T20:44:07+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/30806/"
+    },
     {
       "id": 30684,
       "title": "샤크 무선청소기 에보파워시스템 부스트+ LC751KRLV 라벤더 (649,000원 / 무료)",
