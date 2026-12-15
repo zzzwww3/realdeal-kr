@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 129,
+  "count": 130,
   "deals": [
+    {
+      "id": 30142,
+      "title": "애플 에어팟맥스2 스타라이트(636,210/무료)(카드,맴버십은 추가할인)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "636,210원 무료배송 (국민카드·네이버 멤버십 추가 혜택 가능)",
+      "price_krw": 636210,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 에어팟 맥스 USB-C 스타라이트 정가(76.9만) 대비 17% 할인\n• 국민카드 할인 및 네이버 멤버십 추가 적립 조건 확인 필수",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756741",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/30142.jpg",
+      "published_at": "2026-12-15T19:19:23+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/30142/"
+    },
     {
       "id": 29708,
       "title": "필립스 1200시리즈 커피머신 +원두및 필터증정 (289,000원/무료)",
