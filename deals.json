@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 131,
+  "count": 132,
   "deals": [
+    {
+      "id": 30684,
+      "title": "샤크 무선청소기 에보파워시스템 부스트+ LC751KRLV 라벤더 (649,000원 / 무료)",
+      "mall": "오늘의집",
+      "category": "IT/가전",
+      "effective_price": "네이버페이 603,570원 무료배송 / 포인트 체감 553,570원",
+      "price_krw": 649000,
+      "verdict": "역대가 추천",
+      "summary": "• 자동 먼지비움·1.7kg 경량·배터리 2개 기본에 닌자블렌더 사은품 증정\n• 네이버페이 결제 및 오늘의집 5만P 적립 조건, 가벼운 서브·원룸 청소기로 적합",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756753",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/30684.jpg",
+      "published_at": "2026-12-15T20:10:17+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/30684/"
+    },
     {
       "id": 30385,
       "title": "앤커 사운드코어 C50i 오픈형 블루투스 이어폰 D1101 (49,310원/무료)",
