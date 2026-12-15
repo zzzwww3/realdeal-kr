@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 135,
+  "count": 136,
   "deals": [
+    {
+      "id": 32965,
+      "title": "아이폰17 256 (1,174,310원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "1,174,310원 무료배송 (추첨 쿠폰 적용 시 추가 할인)",
+      "price_krw": 1174310,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 출고가(129만) 대비 약 9% 할인된 아이폰17 256GB 자급제급 가격\n• 자급제 새상품 여부 및 쿠폰 추첨·카드사 결제 조건 확인 필수",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756788",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/32965.jpg",
+      "published_at": "2026-12-15T23:31:47+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/32965/"
+    },
     {
       "id": 32528,
       "title": "아이폰 에어 256GB (1,193,430원/무료)",
