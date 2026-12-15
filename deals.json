@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 130,
+  "count": 131,
   "deals": [
+    {
+      "id": 30385,
+      "title": "앤커 사운드코어 C50i 오픈형 블루투스 이어폰 D1101 (49,310원/무료)",
+      "mall": "카카오쇼핑",
+      "category": "IT/가전",
+      "effective_price": "49,310원 / 무료배송",
+      "price_krw": 49310,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 카카오쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 귀를 막지 않는 오픈형 타입이라사무실에서 주변 소리 들으면서 쓰거나 운동할 ...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756746",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/30385.jpg",
+      "published_at": "2026-12-15T19:42:55+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/30385/"
+    },
     {
       "id": 30142,
       "title": "애플 에어팟맥스2 스타라이트(636,210/무료)(카드,맴버십은 추가할인)",
