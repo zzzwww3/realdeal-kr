@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 128,
+  "count": 129,
   "deals": [
+    {
+      "id": 29708,
+      "title": "필립스 1200시리즈 커피머신 +원두및 필터증정 (289,000원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "289,000원 무료배송 (원두 200g·아쿠아필터 증정)",
+      "price_krw": 289000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 입문용 전자동 커피머신 28만 원대 + 원두 200g·아쿠아필터 사은품 구성\n• 스팀봉 없는 기본 에스프레소·아메리카노 중심 입문자에게 적합",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756728",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/29708.jpg",
+      "published_at": "2026-12-15T18:41:17+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/29708/"
+    },
     {
       "id": 29044,
       "title": "브람스 프리미엄 4D 더블엔진 안마의자 아우라 (1,691,100원/무료)",
