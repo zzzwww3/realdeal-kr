@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 125,
+  "count": 126,
   "deals": [
+    {
+      "id": 28245,
+      "title": "XBOX 키프티콘 10만원 (89,900원/무료)",
+      "mall": "G마켓",
+      "category": "게임/SW",
+      "effective_price": "89,900원 무료배송 (약 10.1% 할인)",
+      "price_krw": 89900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• Xbox 기프트카드 10만원권 약 10% 할인가, 스토어 충전용 무난한 딜\n• 한국 마이크로소프트 계정 전용 코드, 등록 후 환불 불가 주의",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756668",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/28245.jpg",
+      "published_at": "2026-12-15T16:45:58+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/28245/"
+    },
     {
       "id": 27823,
       "title": "필립스 SkinIQ 5000 전기면도기 S5880/33 (124,000원/무료배송)",
