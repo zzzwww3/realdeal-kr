@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 117,
+  "count": 118,
   "deals": [
+    {
+      "id": 24584,
+      "title": "스틸시리즈 Apex Pro TKL 2023 자석축 키보드 (121,800원/무료)",
+      "mall": "컴퓨존",
+      "category": "IT/가전",
+      "effective_price": "121,800원 무료배송",
+      "price_krw": 121800,
+      "verdict": "바로 담을 수준",
+      "summary": "• 옴니포인트 2.0 래피드트리거 텐키리스 정발이 12만 원대 초반\n• 영문자판 유선 모델이며 상품 페이지 쿠폰·할인 적용 필수",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756583",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/24584.jpg",
+      "published_at": "2026-12-15T11:01:23+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/24584/"
+    },
     {
       "id": 24163,
       "title": "에디파이어 MR4BT 유무선 블루투스 모니터 스피커 (97,510원/무료)",
