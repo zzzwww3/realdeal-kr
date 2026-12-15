@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 124,
+  "count": 125,
   "deals": [
+    {
+      "id": 27823,
+      "title": "필립스 SkinIQ 5000 전기면도기 S5880/33 (124,000원/무료배송)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "124,000원 무료배송 / 네이버 멤버십 적립 시 체감 약 11만 원 초반대",
+      "price_krw": 124000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 360도 플렉스 헤드·수염 밀도 센서 탑재, 충전 거치대·코털 트리머 포함 패키지\n• 세척 스테이션 미포함 구성이며, 네이버플러스 멤버십 슈퍼적립 적용 시 메리트 확보",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756663",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/27823.jpg",
+      "published_at": "2026-12-15T16:39:39+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/27823/"
+    },
     {
       "id": 27946,
       "title": "애플스토어] 애플 아이폰 17 자급제 256G (1,175,280원/무료)",
