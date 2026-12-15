@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 134,
+  "count": 135,
   "deals": [
+    {
+      "id": 32528,
+      "title": "아이폰 에어 256GB (1,193,430원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "쿠폰가 1,193,430원 / 국민카드 체감 1,074,000원 무료배송",
+      "price_krw": 1193430,
+      "verdict": "역대가 추천",
+      "summary": "• 출고가 대비 큰 폭 할인된 자급제 256GB 모델, 카드가 107만 원대\n• 0·10·18시 선착순 홀리데이 5% 쿠폰 발급 및 국민카드 결제 조건",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756784",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/32528.png",
+      "published_at": "2026-12-15T22:53:14+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/32528/"
+    },
     {
       "id": 31421,
       "title": "(유료화 예정 2건) Brimstone Brawlers, HideNProp (무료/무료)",
