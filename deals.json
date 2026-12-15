@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 123,
+  "count": 124,
   "deals": [
+    {
+      "id": 27946,
+      "title": "애플스토어] 애플 아이폰 17 자급제 256G (1,175,280원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "1,175,280원 무료배송 (멤버십 포인트 반영 시 약 114.5만원)",
+      "price_krw": 1175280,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 아이폰 17 256GB 자급제 삼성카드 할인가 + 멤버십 약 3만 적립\n• 삼성카드 결제 조건 필수, 네이버플러스 멤버십 유무에 따라 체감가 상이",
+      "url": "https://m.site.naver.com/2n7dS",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/27946.jpg",
+      "published_at": "2026-12-15T16:17:06+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/27946/"
+    },
     {
       "id": 27786,
       "title": "아이폰 17프로 1,339,150원(31,110원 캐시적립/삼성,하나)",
