@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 120,
+  "count": 121,
   "deals": [
+    {
+      "id": 27458,
+      "title": "레노버 V15 G7 IWC (599,000원/무료배송)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "599,000원 / 무료배송",
+      "price_krw": 599000,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 등록 특가 (뽐뿌 검증 피드).\n• 지마켓 빡세일로 레노버 할인하네요중복쿠폰에 카드할인까지 받으면 저 가격나와요...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756655",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/27458.jpg",
+      "published_at": "2026-12-15T15:16:13+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/27458/"
+    },
     {
       "id": 26932,
       "title": "애플 에어팟맥스2 스타라이트/636,210(카드,맴버십은 추가할인)",
