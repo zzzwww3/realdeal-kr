@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 121,
+  "count": 122,
   "deals": [
+    {
+      "id": 27701,
+      "title": "아이폰 17프로 256딥블루(1,343,820원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "1,343,820원 무료배송 / 국민카드 체감 약 125만원",
+      "price_krw": 1343820,
+      "verdict": "역대가 추천",
+      "summary": "• 출고가 179만원 대비 쿠폰 적용 25% 할인, 카드 추가 시 최대 30% 인하\n• 홀리데이 쿠폰 적용 필수, 국민카드 결제 및 딥블루 단일 색상 조건 확인 필요",
+      "url": "https://naver.me/5RAe7lTB",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/27701.jpg",
+      "published_at": "2026-12-15T15:38:12+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/27701/"
+    },
     {
       "id": 27458,
       "title": "레노버 V15 G7 IWC (599,000원/무료배송)",
