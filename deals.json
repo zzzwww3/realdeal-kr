@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 133,
+  "count": 134,
   "deals": [
+    {
+      "id": 31421,
+      "title": "(유료화 예정 2건) Brimstone Brawlers, HideNProp (무료/무료)",
+      "mall": "스팀",
+      "category": "게임/SW",
+      "effective_price": "0원 (무료 라이브러리 등록)",
+      "price_krw": null,
+      "verdict": "바로 담을 수준",
+      "summary": "• 유료 전환 예정 스팀 인디 게임 2종 무료 영구 등록\n• 유료화 전환 전 스팀 계정 라이브러리 등록 시 영구 소장 가능",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756771",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/31421.jpg",
+      "published_at": "2026-12-15T21:42:54+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/31421/"
+    },
     {
       "id": 30806,
       "title": "앤커 사운드코어 리버티 5 프로 무선 블루투스 이어폰 (161,514원/무료)",
