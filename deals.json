@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 126,
+  "count": 127,
   "deals": [
+    {
+      "id": 28856,
+      "title": "로지텍 MX Master 3S (66,840원/무배)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "66,840원 무료배송 (카드 7% 할인가)",
+      "price_krw": 66840,
+      "verdict": "역대가 수준 추천",
+      "summary": "• 무소음 클릭·무한 휠 탑재 플래그십 사무용 마우스, 6만 원대 중반 호조건\n• 해외직구 모델(국내 무상 AS 불가), 삼성·농협·IBK나라사랑카드 결제 필수",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756689",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/28856.png",
+      "published_at": "2026-12-15T17:24:48+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/28856/"
+    },
     {
       "id": 28245,
       "title": "XBOX 키프티콘 10만원 (89,900원/무료)",
