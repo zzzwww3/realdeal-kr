@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 139,
+  "count": 140,
   "deals": [
+    {
+      "id": 40593,
+      "title": "스타리온 타워형 전기히터 전기난로 온풍기 (29,900원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "29,900원 무료배송",
+      "price_krw": 29900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 리모컨·타이머·전도안전 스위치 탑재 타워형 PTC 온풍기 2만원대 후반 무료배송\n• 소비전력(약 2000W)이 높아 멀티탭 대신 벽면 단독 콘센트 연결 권장",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756856",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/40593.jpg",
+      "published_at": "2026-12-16T10:36:03+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/40593/"
+    },
     {
       "id": 40345,
       "title": "라데온 RX 9070XT 16GB (1,299,000원/무료)",
