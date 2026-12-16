@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 145,
+  "count": 146,
   "deals": [
+    {
+      "id": 45322,
+      "title": "로지텍 MX Master 4 무선 블루투스 마우스 최신상(113,900원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "삼성카드 결제 체감가 113,900원 (무료배송)",
+      "price_krw": 113900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 햅틱 피드백·액션링 추가된 신형, 정발 대비 5만원 이상 저렴\n• 삼성카드 결제 필수 및 해외직구 상품으로 국내 무상 AS 제외 유의",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756985",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/45322.png",
+      "published_at": "2026-12-16T17:30:51+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/45322/"
+    },
     {
       "id": 44680,
       "title": "컬쳐랜드상품권 5만원 (46,500원/무료)",
