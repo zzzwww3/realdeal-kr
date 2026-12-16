@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 147,
+  "count": 148,
   "deals": [
+    {
+      "id": 46427,
+      "title": "필립스 전기면도기 S9973+세정액4개+휴대용면도기(228,990원/무배)",
+      "mall": "11번가",
+      "category": "IT/가전",
+      "effective_price": "228,990원 무료배송",
+      "price_krw": 228990,
+      "verdict": "구성품 포함 시 바로 담을 수준",
+      "summary": "• SkinIQ 9000 시리즈 본품에 세정액 4개·휴대용 면도기 증정 구성\n• 구형 라인업이나 피부 자극 적은 회전식 선호자에게 적합(라방 한정 혜택 확인)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757012",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/46427.jpg",
+      "published_at": "2026-12-16T19:08:32+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/46427/"
+    },
     {
       "id": 45634,
       "title": "하츠 빈앤홈 캡슐 원두 반자동 에스프레소 커피머신 (79,000원/무료)",
