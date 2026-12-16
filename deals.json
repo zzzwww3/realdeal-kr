@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 146,
+  "count": 147,
   "deals": [
+    {
+      "id": 45634,
+      "title": "하츠 빈앤홈 캡슐 원두 반자동 에스프레소 커피머신 (79,000원/무료)",
+      "mall": "카카오쇼핑",
+      "category": "IT/가전",
+      "effective_price": "79,000원 무료배송",
+      "price_krw": 79000,
+      "verdict": "역대가 추천",
+      "summary": "• 상시가 11~12만 원대 멀티 커피머신 역대가 7만 원대 특가, 20bar 압력\n• 분쇄원두·네스프레소·돌체구스토 겸용, 원두 사용 시 별도 그라인더 필요",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756993",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/45634.jpg",
+      "published_at": "2026-12-16T17:58:26+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/45634/"
+    },
     {
       "id": 45322,
       "title": "로지텍 MX Master 4 무선 블루투스 마우스 최신상(113,900원/무료)",
