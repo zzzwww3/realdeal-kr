@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 142,
+  "count": 143,
   "deals": [
+    {
+      "id": 41630,
+      "title": "하츠 이동식 듀얼 스팀청소기 포미바 99.9% 살균 (39,900원/무료)",
+      "mall": "카카오쇼핑",
+      "category": "IT/가전",
+      "effective_price": "39,900원 무료배송",
+      "price_krw": 39900,
+      "verdict": "역대가 추천",
+      "summary": "• 150℃ 고온 스팀·6단계 분사 지원, 통상 5~7만원대 대비 3만원대 특가\n• 유선형 이동식 구조로 주방·욕실 찌든 때 및 다용도 살균 청소용 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756900",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/41630.jpg",
+      "published_at": "2026-12-16T12:08:18+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/41630/"
+    },
     {
       "id": 41329,
       "title": "아이폰 18 프로 자급제 256GB 버건디 (1,890,890원/무료)",
