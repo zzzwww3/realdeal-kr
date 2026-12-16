@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 143,
+  "count": 144,
   "deals": [
+    {
+      "id": 43874,
+      "title": "레트로파이터 6D 8K 유무선 컨트롤러 예약판매 최대 40000원",
+      "mall": "네이버쇼핑",
+      "category": "게임/SW",
+      "effective_price": "40,000원",
+      "price_krw": 40000,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (루리웹 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109923",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/43874.webp",
+      "published_at": "2026-12-16T15:21:55+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/43874/"
+    },
     {
       "id": 41630,
       "title": "하츠 이동식 듀얼 스팀청소기 포미바 99.9% 살균 (39,900원/무료)",
