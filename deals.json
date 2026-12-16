@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 141,
+  "count": 142,
   "deals": [
+    {
+      "id": 41329,
+      "title": "아이폰 18 프로 자급제 256GB 버건디 (1,890,890원/무료)",
+      "mall": "SSG",
+      "category": "IT/가전",
+      "effective_price": "1,890,890원 무료배송 (롯데카드 24개월 무이자 가능)",
+      "price_krw": 1890890,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 출고가 199만 대비 약 5% 할인된 아이폰 18 프로 256GB 자급제\n• 하이마트몰 판매, 롯데카드 결제 시 최대 24개월 무이자 할부 지원",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756890",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/41329.jpg",
+      "published_at": "2026-12-16T11:41:04+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/41329/"
+    },
     {
       "id": 40716,
       "title": "파인뷰 LXQ700 POWER Wi-Fi 스마트폰 연동 QHD 블랙박스+GPS (129,200원/무료)",
