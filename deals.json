@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 136,
+  "count": 137,
   "deals": [
+    {
+      "id": 39883,
+      "title": "MSI 2026 모던 A16 LE J1M-R7 카할977,870원",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "977,870원",
+      "price_krw": 977870,
+      "verdict": "주목할 특가",
+      "summary": "• 쿠팡 등록 특가 (루리웹 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "https://link.coupang.com/a/jv33cR5W7o",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/39883.webp",
+      "published_at": "2026-12-16T09:27:47+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/39883/"
+    },
     {
       "id": 32965,
       "title": "아이폰17 256 (1,174,310원/무료)",
