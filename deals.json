@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 153,
+  "count": 154,
   "deals": [
+    {
+      "id": 54969,
+      "title": "EDIFIER Comfo Bass 오픈 이어 블루투스 오픈형이어폰 (42,900원/무료)",
+      "mall": "롯데홈쇼핑",
+      "category": "IT/가전",
+      "effective_price": "42,900원 / 무료배송",
+      "price_krw": 42900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 롯데홈쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 베이스소리 좋아하면 가성비에요저가 귀찌형 중에서 음질 괜찮은 수준입니다보통 ...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757199",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/54969.jpg",
+      "published_at": "2026-12-17T17:07:27+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/54969/"
+    },
     {
       "id": 55579,
       "title": "삼성 26년 신제품 인피니트AI공기청정기 100 리유저블 공기청정기 (1,213,730원/무료)",
