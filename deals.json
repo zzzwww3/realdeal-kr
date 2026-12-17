@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 151,
+  "count": 152,
   "deals": [
+    {
+      "id": 55487,
+      "title": "위닉스 뽀송 1등급 17L 제습기 (219,700원/무료)",
+      "mall": "11번가",
+      "category": "IT/가전",
+      "effective_price": "219,700원 / 무료배송",
+      "price_krw": 219700,
+      "verdict": "주목할 특가",
+      "summary": "• 11번가 등록 특가 (루리웹 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109948",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/55487.webp",
+      "published_at": "2026-12-17T16:09:39+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/55487/"
+    },
     {
       "id": 54903,
       "title": "모란카노 GaN PD 25W C타입 초고속 충전기 어댑터, 화이트, 1개(5158/무료)",
