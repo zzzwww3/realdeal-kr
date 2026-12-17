@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 150,
+  "count": 151,
   "deals": [
+    {
+      "id": 54903,
+      "title": "모란카노 GaN PD 25W C타입 초고속 충전기 어댑터, 화이트, 1개(5158/무료)",
+      "mall": "토스쇼핑",
+      "category": "IT/가전",
+      "effective_price": "5,158원 무료배송",
+      "price_krw": null,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• GaN 적용 PD 25W PPS 어댑터 무배 5천원 초반대 소액 특가\n• C타입 케이블 미포함 단품 구성, 스마트폰 서브 충전기용 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757197",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/54903.png",
+      "published_at": "2026-12-17T16:03:39+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/54903/"
+    },
     {
       "id": 53873,
       "title": "8BitDo Retro108 블루투스 레트로 키보드 유무선 조약돌 기계식 풀배열 게이밍 키보드 (105,110/무료)",
