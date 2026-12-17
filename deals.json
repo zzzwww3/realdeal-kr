@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 154,
+  "count": 155,
   "deals": [
+    {
+      "id": 56244,
+      "title": "위닉스 뽀송 1등급 17L 제습기 DN3E170-LWK (219,700원/무료)",
+      "mall": "11번가",
+      "category": "IT/가전",
+      "effective_price": "219,700원 무료배송 (즉시할인 10% + 쿠폰 8,000원 적용)",
+      "price_krw": 219700,
+      "verdict": "바로 담을 수준",
+      "summary": "• 일 제습 17L·에너지 1등급 모델, 상시가 대비 약 3만 원 저렴한 역대가급\n• 100대 한정 수량, 쿠폰 적용 필수 및 인버터 유무·소음 특성 확인 권장",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757240",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/56244.jpg",
+      "published_at": "2026-12-17T17:53:16+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/56244/"
+    },
     {
       "id": 54969,
       "title": "EDIFIER Comfo Bass 오픈 이어 블루투스 오픈형이어폰 (42,900원/무료)",
