@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 165,
+  "count": 167,
   "deals": [
+    {
+      "id": 62103,
+      "title": "스팀 용과 같이 극 1+2 3,800원",
+      "mall": "네이버쇼핑",
+      "category": "게임/SW",
+      "effective_price": "3,800원",
+      "price_krw": 3800,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (루리웹 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/110009",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/62103.webp",
+      "published_at": "2026-12-18T22:56:02+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/62103/"
+    },
+    {
+      "id": 62265,
+      "title": "필립스 3000시리즈 에어프라이어 7.2L NA342/00 +베이킹트레이 (116,340원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "116,340원 / 무료배송",
+      "price_krw": 116340,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 필립스 3000시리즈 에어프라이어 7.2L NA342/00 +베이킹트레이 최...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757525",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/62265.jpg",
+      "published_at": "2026-12-18T22:55:49+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/62265/"
+    },
     {
       "id": 62084,
       "title": "필립스 PSG6064/80  스팀 제너레이터 6000 리퍼 (149,000원/무료)",
