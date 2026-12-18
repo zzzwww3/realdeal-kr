@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 161,
+  "count": 162,
   "deals": [
+    {
+      "id": 61296,
+      "title": "ASUS9070XT/1,617,000원/체감1,458,300원",
+      "mall": "하이마트",
+      "category": "게임/SW",
+      "effective_price": "1,617,000원",
+      "price_krw": 1617000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 하이마트 등록 특가 (루리웹 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109994",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/61296.webp",
+      "published_at": "2026-12-18T14:51:21+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/61296/"
+    },
     {
       "id": 60842,
       "title": "콜오브듀티 모던워페 4 (56,000원/무료)",
