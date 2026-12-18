@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 157,
+  "count": 159,
   "deals": [
+    {
+      "id": 59846,
+      "title": "레이저 바이퍼 V3 Pro (138,570원/무배)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "138,570원 무료배송 (홀리데이 쿠폰 적용 시)",
+      "price_krw": 138570,
+      "verdict": "역대가 추천",
+      "summary": "• 54g 초경량 무선 게이밍 마우스, 정가 23.9만 대비 역대가 수준 할인\n• 홀리데이 쿠폰 수령·적용 필수, 좌우대칭 그립 FPS 유저에게 적합",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757413",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/59846.png",
+      "published_at": "2026-12-18T12:52:46+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/59846/"
+    },
+    {
+      "id": 59856,
+      "title": "쌍쌍바 듀얼 충전식 손난로 보조배터리 10000mAh (36,680원/무배)",
+      "mall": "오늘의집",
+      "category": "IT/가전",
+      "effective_price": "36,680원 무료배송",
+      "price_krw": 36680,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 5000mAhx2 분리형 손난로 겸 보조배터리, 상시가 대비 약 25% 할인\n• 단순 10000mAh 가성비보다 이색 디자인·선물용 목적에 적합",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757403",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/59856.png",
+      "published_at": "2026-12-18T12:52:26+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/59856/"
+    },
     {
       "id": 57168,
       "title": "tcl 세미 빌트인 476리터 4도어 냉장고 +10만원상품권 (582,730원/무료)",
