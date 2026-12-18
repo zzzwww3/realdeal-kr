@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 160,
+  "count": 161,
   "deals": [
+    {
+      "id": 60842,
+      "title": "콜오브듀티 모던워페 4 (56,000원/무료)",
+      "mall": "스팀",
+      "category": "게임/SW",
+      "effective_price": "56,000원 / 무료배송",
+      "price_krw": 56000,
+      "verdict": "주목할 특가",
+      "summary": "• 스팀 등록 특가 (뽐뿌 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757430",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/60842.jpg",
+      "published_at": "2026-12-18T14:19:19+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/60842/"
+    },
     {
       "id": 60528,
       "title": "프롬비 간편 휴대용 500ml 더블미스트 미니가습기 (23,840원/무배)",
