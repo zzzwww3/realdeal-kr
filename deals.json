@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 167,
+  "count": 168,
   "deals": [
+    {
+      "id": 62970,
+      "title": "Circle Empires (무료)",
+      "mall": "GOG",
+      "category": "게임/SW",
+      "effective_price": "무료배송",
+      "price_krw": null,
+      "verdict": "주목할 특가",
+      "summary": "• GOG 등록 특가 (루리웹 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/110012",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/62970.webp",
+      "published_at": "2026-12-18T23:54:47+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/62970/"
+    },
     {
       "id": 62103,
       "title": "스팀 용과 같이 극 1+2 3,800원",
