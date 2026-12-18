@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 159,
+  "count": 160,
   "deals": [
+    {
+      "id": 60528,
+      "title": "프롬비 간편 휴대용 500ml 더블미스트 미니가습기 (23,840원/무배)",
+      "mall": "11번가",
+      "category": "IT/가전",
+      "effective_price": "23,840원 / 무료배송",
+      "price_krw": 23840,
+      "verdict": "주목할 특가",
+      "summary": "• 11번가 등록 특가 (뽐뿌 검증 피드).\n• https://plan.11st.co.kr/plan/mobile/exhibi...",
+      "url": "https://plan.11st.co.kr/plan/mobile/exhibitions/2199799/detail여기에서",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/60528.png",
+      "published_at": "2026-12-18T13:47:31+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/60528/"
+    },
     {
       "id": 59846,
       "title": "레이저 바이퍼 V3 Pro (138,570원/무배)",
