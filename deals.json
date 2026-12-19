@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 174,
+  "count": 175,
   "deals": [
+    {
+      "id": 71837,
+      "title": "독거미 AULA F87Pro V2 8K 저소음 솜사탕축 기계식키보드 12000mah(49,900원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "49,900원 / 무료배송",
+      "price_krw": 49900,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 등록 특가 (뽐뿌 검증 피드).\n• 쿠폰 받고 삼성카드 결제하시면 49,900원 나옵니다이번 V2 모델은 배터리...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757662",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/71837.png",
+      "published_at": "2026-12-19T22:44:22+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/71837/"
+    },
     {
       "id": 71312,
       "title": "익시드 모델 트리니티 RX-78-2 3종 세트 / 53.38달러(무배)",
