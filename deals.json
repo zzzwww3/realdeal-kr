@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 168,
+  "count": 170,
   "deals": [
+    {
+      "id": 66332,
+      "title": "CX PRO 매직타워 N 자동먼지비움 무선청소기 (260,100원/무료)",
+      "mall": "오늘의집",
+      "category": "IT/가전",
+      "effective_price": "260,100원 / 무료배송",
+      "price_krw": 260100,
+      "verdict": "주목할 특가",
+      "summary": "• 오늘의집 등록 특가 (뽐뿌 검증 피드).\n• 자동먼지비움 기능이 있는 무선청소기고 24시간 한정 특가할인으로장바구니 쿠폰...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757554",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/66332.jpg",
+      "published_at": "2026-12-19T09:56:18+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/66332/"
+    },
+    {
+      "id": 66328,
+      "title": "필립스 2200시리즈 전자동 커피머신 EP2225/09 (295,200원/무료)",
+      "mall": "오늘의집",
+      "category": "IT/가전",
+      "effective_price": "295,200원 / 무료배송",
+      "price_krw": 295200,
+      "verdict": "주목할 특가",
+      "summary": "• 오늘의집 등록 특가 (뽐뿌 검증 피드).\n• 원두 분쇄 굵기 다이얼로 조절할 수 있는 모델입니다커피머신 외에 스팀다리미나...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757558",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/66328.jpg",
+      "published_at": "2026-12-19T09:56:09+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/66328/"
+    },
     {
       "id": 62970,
       "title": "Circle Empires (무료)",
