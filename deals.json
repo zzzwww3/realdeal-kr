@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 175,
+  "count": 176,
   "deals": [
+    {
+      "id": 72532,
+      "title": "1+1 아이스마트 T1 커널형 블투 이어폰(14,750원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "14,750원 / 무료배송",
+      "price_krw": 14750,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 등록 특가 (뽐뿌 검증 피드).\n• 무선이어폰 1+1 구성으로 개당 7천원대네요 블투 5.4에 C타입 충전, 생...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757663",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/72532.png",
+      "published_at": "2026-12-19T23:52:55+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/72532/"
+    },
     {
       "id": 71837,
       "title": "독거미 AULA F87Pro V2 8K 저소음 솜사탕축 기계식키보드 12000mah(49,900원/무료)",
