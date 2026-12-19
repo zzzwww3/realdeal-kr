@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 171,
+  "count": 172,
   "deals": [
+    {
+      "id": 68352,
+      "title": "필립스 SkinIQ 5000 시리즈 전기면도기 + 증정 (128,940원/무료)",
+      "mall": "카카오쇼핑",
+      "category": "IT/가전",
+      "effective_price": "128,940원 / 무료배송",
+      "price_krw": 128940,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 카카오쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 임문용으로 괜찮은 5000 시리즈 입니다폼클렌징, 코털트리머 증정 있어요다른...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757616",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/68352.jpg",
+      "published_at": "2026-12-19T17:16:27+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/68352/"
+    },
     {
       "id": 68231,
       "title": "(빕스/뚜레쥬르) CJ푸드빌 통합 기프트카드 5만원권 (45,000원/무료)",
