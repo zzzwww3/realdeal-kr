@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 170,
+  "count": 171,
   "deals": [
+    {
+      "id": 68231,
+      "title": "(빕스/뚜레쥬르) CJ푸드빌 통합 기프트카드 5만원권 (45,000원/무료)",
+      "mall": "G마켓",
+      "category": "게임/SW",
+      "effective_price": "45,000원 / 무료배송",
+      "price_krw": 45000,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 할인·결제 혜택 적용 시 체감가 메리트 우수.\n• 쿠폰·결제수단 적용 여부 및 최종 결제 금액 확인 필수.",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757611",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/68231.png",
+      "published_at": "2026-12-19T17:05:48+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/68231/"
+    },
     {
       "id": 66332,
       "title": "CX PRO 매직타워 N 자동먼지비움 무선청소기 (260,100원/무료)",
