@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 172,
+  "count": 173,
   "deals": [
+    {
+      "id": 69227,
+      "title": "도루코 페이스7 면도기 대용량 풀세트 (29,630원/무배)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "29,630원 / 무료배송",
+      "price_krw": 29630,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 등록 특가 (뽐뿌 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757626",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/69227.jpg",
+      "published_at": "2026-12-19T18:31:54+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/69227/"
+    },
     {
       "id": 68352,
       "title": "필립스 SkinIQ 5000 시리즈 전기면도기 + 증정 (128,940원/무료)",
