@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 178,
+  "count": 179,
   "deals": [
+    {
+      "id": 79532,
+      "title": "삼성공식파트너 JBL BAR 1000 MK2 7.1.4채널 사운드바 홈시어터 TV스피커 (939,970원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "939,970원 / 무료배송",
+      "price_krw": 939970,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 960w 돌비dtsX 퓨어보이스2.0 멀티빔3.0 블투5.3 분리형 무선 스...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757698",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/79532.jpg",
+      "published_at": "2026-12-20T10:49:22+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/79532/"
+    },
     {
       "id": 79106,
       "title": "휴스톰 이오닉 플라즈마 BLDC 드라이기 BLDC-SB (24,090원/무배)",
