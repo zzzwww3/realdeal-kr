@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 204,
+  "count": 205,
   "deals": [
+    {
+      "id": 85928,
+      "title": "TC-7 씨위드 허브 두피 클리닉 다시마 헤어 트리트먼트 500ml (5,990원/무배)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "5,990원 / 무료배송",
+      "price_krw": 5990,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 다시마 성분있어서 머릿결 부드러워지고 두피에 보습, 영양 공급됩니다2개세트는...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758039",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/85928.jpg",
+      "published_at": "2026-12-21T20:16:21+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/85928/"
+    },
     {
       "id": 84717,
       "title": "아트뮤 신제품 할인",
