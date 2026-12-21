@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 207,
+  "count": 208,
   "deals": [
+    {
+      "id": 87099,
+      "title": "에어팟 5세대 액티브 노이즈캔슬링 유선충전 (168,500원/무료)",
+      "mall": "롯데온",
+      "category": "IT/가전",
+      "effective_price": "168,500원 무료배송 (삼성페이 삼성/우리카드 결제 조건)",
+      "price_krw": 168500,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 에어팟 5세대 ANC 유선충전 직구 16만원대 무료배송\n• 해외직구(글로벌 워런티 가능)·무선충전 미지원·삼페 삼성/우리카드 조건",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758063",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/87099.jpg",
+      "published_at": "2026-12-21T21:22:04+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/87099/"
+    },
     {
       "id": 85238,
       "title": "드리미 L50s Pro Ultra 올인원 로봇청소기 (589,620원/무료)",
