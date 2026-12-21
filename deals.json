@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 185,
+  "count": 187,
   "deals": [
+    {
+      "id": 80404,
+      "title": "글라스 에어프라이어 4.5L / 6L / 크리스피 (64,980원~/무료)",
+      "mall": "오늘의집",
+      "category": "IT/가전",
+      "effective_price": "64,980원 / 무료배송",
+      "price_krw": 64980,
+      "verdict": "주목할 특가",
+      "summary": "• 오늘의집 등록 특가 (뽐뿌 검증 피드).\n• 식세기 사용 가능한 글라스 에어프라이어이고 오븐장갑+오븐패드 포함 구성입니다...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757869",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/80404.jpg",
+      "published_at": "2026-12-21T12:17:10+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/80404/"
+    },
+    {
+      "id": 80843,
+      "title": "필립스 3000시리즈 에어프라이어 7.2L NA342/00 (125,100원/무료배송)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "125,100원 / 무료배송",
+      "price_krw": 125100,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 네이버 멤버십 기준 체감가 10만원 중반대까지 내려가고 베이킹트레이도 추가 ...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757886",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/80843.jpg",
+      "published_at": "2026-12-21T12:17:00+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/80843/"
+    },
     {
       "id": 80526,
       "title": "써메이션 파워드라이븐 PPS/PD 45W 충전기 2개입 C타입 (8,260원/무료)",
