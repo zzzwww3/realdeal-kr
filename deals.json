@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 198,
+  "count": 199,
   "deals": [
+    {
+      "id": 84937,
+      "title": "삼성 G7 32인치 게이밍모니터 IPS UHD 144Hz (599,230원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "599,230원 / 무료배송",
+      "price_krw": 599230,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (뽐뿌 검증 피드).\n• UHD 32인치 144hz 350니트DCI-P3 94~95% sRGB 99%...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757989",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/84937.jpg",
+      "published_at": "2026-12-21T18:10:30+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/84937/"
+    },
     {
       "id": 84689,
       "title": "젠하이저 HD600 오픈형 유선 헤드폰 (279,300원/무료)",
