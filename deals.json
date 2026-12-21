@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 193,
+  "count": 194,
   "deals": [
+    {
+      "id": 83874,
+      "title": "목우촌 국내산 허브갈릭 훈제오리 슬라이스 210g 10팩 + 떡갈비 증정 (27,370원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "27,370원 / 무료배송",
+      "price_krw": 27370,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 등록 특가 (뽐뿌 검증 피드).\n• 국내산 훈제오리고 슬라이스 되어 있어 먹기편합니다210g 10팩 구성에 떡갈...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757949",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/83874.jpg",
+      "published_at": "2026-12-21T16:05:11+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/83874/"
+    },
     {
       "id": 83695,
       "title": "신일 팬히터 1200 아이보리 SFH-JS1200 (436,340원/무료)",
