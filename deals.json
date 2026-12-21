@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 210,
+  "count": 211,
   "deals": [
+    {
+      "id": 87595,
+      "title": "BR-Monitor6 블루투스 5.3 홈스튜디오 모니터 스피커(M60동일모델) (107,583원/무료)",
+      "mall": "오늘의집",
+      "category": "IT/가전",
+      "effective_price": "107,583원 무료배송 (장바구니 쿠폰+결제할인 적용가)",
+      "price_krw": 107583,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 에디파이어 M60 정발판, 66W·LDAC·USB-C·전용 스탠드 기본 포함\n• 오늘의고백 장바구니 쿠폰+결제할인 조건, 역대가(10만 초반) 근접가",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758073",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/87595.png",
+      "published_at": "2026-12-21T22:24:11+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/87595/"
+    },
     {
       "id": 87222,
       "title": "필립스 SkinIQ 7000 전기면도기 S7887/72 (197,100원/무배)",
