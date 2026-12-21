@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 206,
+  "count": 207,
   "deals": [
+    {
+      "id": 85238,
+      "title": "드리미 L50s Pro Ultra 올인원 로봇청소기 (589,620원/무료)",
+      "mall": "카카오쇼핑",
+      "category": "IT/가전",
+      "effective_price": "589,620원 무료배송 (카카오페이 5% 적용가)",
+      "price_krw": 589620,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• L시리즈 최신형, 가열판 추가로 100도 온수세척 지원 물통형 올인원\n• 카카오페이 머니·카드 결제 시 5% 할인 적용 필수, 물통형 모델 확인",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757998",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/85238.jpg",
+      "published_at": "2026-12-21T20:28:36+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/85238/"
+    },
     {
       "id": 85805,
       "title": "JMW M5001A PLUS PRO 고성능 1700W 터보 BLDC 항공모터 헤어 드라이기 (51,200원/무료)",
