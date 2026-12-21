@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 182,
+  "count": 184,
   "deals": [
+    {
+      "id": 80155,
+      "title": "웍스 충전 스크류 드라이버 전동(31,900원/무배)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "31,900원 / 무료배송",
+      "price_krw": 31900,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 충전식전동 드라이버C타입충전 31가지 비트세트구성이에요가정집에 한개정도두면좋...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757860",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/80155.png",
+      "published_at": "2026-12-21T11:11:59+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/80155/"
+    },
+    {
+      "id": 80402,
+      "title": "밀레시스텍 무타공 지문인식 푸시풀 도어락 ME-P73F(162,750원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "162,750원 / 무료배송",
+      "price_krw": 162750,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 밀레 P73F 도어락 한 17~18 유지중이었는데 16.2로 기존 최저랑 같...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757871",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/80402.jpg",
+      "published_at": "2026-12-21T11:11:50+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/80402/"
+    },
     {
       "id": 79831,
       "title": "필립스 에브니아 32M2N5800 4K IPS 모니터 (449,700원)",
