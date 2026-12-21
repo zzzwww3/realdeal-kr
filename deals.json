@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 184,
+  "count": 185,
   "deals": [
+    {
+      "id": 80526,
+      "title": "써메이션 파워드라이븐 PPS/PD 45W 충전기 2개입 C타입 (8,260원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "8,260원 / 무료배송",
+      "price_krw": 8260,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 등록 특가 (뽐뿌 검증 피드).\n• 이거보통 9천원대에 2개여서 한 4400원당 1개 꼴이었는데8260원에 무배...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757880",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/80526.jpg",
+      "published_at": "2026-12-21T11:18:11+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/80526/"
+    },
     {
       "id": 80155,
       "title": "웍스 충전 스크류 드라이버 전동(31,900원/무배)",
