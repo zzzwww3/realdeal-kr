@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 190,
+  "count": 191,
   "deals": [
+    {
+      "id": 80223,
+      "title": "홈리아 더스트제로 PRO 220BL-CST-PRO 무선청소기 물걸레 세트 (189,550원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "189,550원 / 무료배송",
+      "price_krw": 189550,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 등록 특가 (뽐뿌 검증 피드).\n• 물걸레 브러시랑 먼지봉투 5개까지 같이 오는 세트네요판매자 5%와 지마켓 7...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757862",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/80223.jpg",
+      "published_at": "2026-12-21T13:28:40+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/80223/"
+    },
     {
       "id": 81464,
       "title": "윌라 오디오북 전자책 베이직 멤버십 12개월권 (카드 84,170원/무료)",
