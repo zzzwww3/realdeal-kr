@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 197,
+  "count": 198,
   "deals": [
+    {
+      "id": 84689,
+      "title": "젠하이저 HD600 오픈형 유선 헤드폰 (279,300원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "279,300원 / 무료배송",
+      "price_krw": 279300,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 홀리데이쿠폰 7% + 농협 카드할인 5% 279,300원 적립금까지하면 26...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757977",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/84689.jpg",
+      "published_at": "2026-12-21T17:16:44+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/84689/"
+    },
     {
       "id": 84593,
       "title": "네이버지도 랜덤포인트뽑기 (무료/무료)",
