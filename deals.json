@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 208,
+  "count": 209,
   "deals": [
+    {
+      "id": 87103,
+      "title": "AULA 독거미 G7 Pro V2 게이밍 블루투스 무선헤드셋 노이즈캔슬링 충전독포함 2000mah(41,850원/무료)",
+      "mall": "옥션",
+      "category": "IT/가전",
+      "effective_price": "41,850원 무료배송 (중복쿠폰 및 카드할인 적용가)",
+      "price_krw": 41850,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 2000mAh 대용량 배터리와 마그네틱 충전독 포함 가성비 무선 헤드셋\n• 5천원 중복쿠폰과 카드할인 적용 필수, 가성비 게이밍 입문용 적합",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758059",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/87103.jpg",
+      "published_at": "2026-12-21T21:28:14+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/87103/"
+    },
     {
       "id": 87099,
       "title": "에어팟 5세대 액티브 노이즈캔슬링 유선충전 (168,500원/무료)",
