@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 200,
+  "count": 201,
   "deals": [
+    {
+      "id": 85309,
+      "title": "필립스 1200시리즈 전자동 커피머신 라떼클래식 EP1220/19 +먼스커피원두&아쿠아필터 (289,000원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "289,000원 / 무료배송",
+      "price_krw": 289000,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 홀리데이 7%쿠폰시 28.9만 농협카드 추가 할인시 280,330원필립스 E...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758001",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/85309.jpg",
+      "published_at": "2026-12-21T18:22:32+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/85309/"
+    },
     {
       "id": 85310,
       "title": "루컴즈 크런치 마스터 에어프라이어 4.0L+1.5L (89,000원)",
