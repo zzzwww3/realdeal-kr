@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 194,
+  "count": 195,
   "deals": [
+    {
+      "id": 83943,
+      "title": "레노버 샤오신패드 프로 13 8GB+256GB (카드할인 시 341,810원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "341,810원 / 무료배송",
+      "price_krw": 341810,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 할인·결제 혜택 적용 시 체감가 메리트 우수.\n• 쿠폰·결제수단 적용 여부 및 최종 결제 금액 확인 필수.",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757952",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/83943.jpg",
+      "published_at": "2026-12-21T16:11:21+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/83943/"
+    },
     {
       "id": 83874,
       "title": "목우촌 국내산 허브갈릭 훈제오리 슬라이스 210g 10팩 + 떡갈비 증정 (27,370원/무료)",
