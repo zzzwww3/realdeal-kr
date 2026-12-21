@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 211,
+  "count": 212,
   "deals": [
+    {
+      "id": 88779,
+      "title": "1+1 샤오미 미지아 구강세정기 2세대 MEO705(45,750원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "2개 45,750원 무료배송 (개당 약 22,875원 / 쿠폰+카드할인)",
+      "price_krw": 45750,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• MEO705 2세대 1+1 구성, 개당 2.2만원대로 최저가권 메리트\n• 장바구니 5천원 쿠폰 및 삼성·롯데·NH·BC 카드 결제, 직구 통관부호 필요",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758083",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/88779.png",
+      "published_at": "2026-12-21T23:50:39+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/88779/"
+    },
     {
       "id": 87595,
       "title": "BR-Monitor6 블루투스 5.3 홈스튜디오 모니터 스피커(M60동일모델) (107,583원/무료)",
