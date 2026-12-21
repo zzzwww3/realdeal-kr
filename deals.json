@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 209,
+  "count": 210,
   "deals": [
+    {
+      "id": 87222,
+      "title": "필립스 SkinIQ 7000 전기면도기 S7887/72 (197,100원/무배)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "197,100원 무료배송 / 멤버십 슈퍼적립 체감 약 17.7만원",
+      "price_krw": 197100,
+      "verdict": "바로 담을 수준",
+      "summary": "• 360도 플렉스 헤드·자동 속도조절·무선 세척기 포함 풀구성 역대가급 가격\n• 네이버 멤버십 슈퍼적립 10% 적용 시 17만원대 체감, 저자극 면도기 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758066",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/87222.jpg",
+      "published_at": "2026-12-21T21:34:39+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/87222/"
+    },
     {
       "id": 87103,
       "title": "AULA 독거미 G7 Pro V2 게이밍 블루투스 무선헤드셋 노이즈캔슬링 충전독포함 2000mah(41,850원/무료)",
