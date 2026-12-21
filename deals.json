@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 187,
+  "count": 188,
   "deals": [
+    {
+      "id": 81339,
+      "title": "쿠첸 가열식 신생아 아기 가습기 (109,540원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "109,540원 / 무료배송",
+      "price_krw": 109540,
+      "verdict": "주목할 특가",
+      "summary": "• G마켓 등록 특가 (뽐뿌 검증 피드).\n• sus 304 스테린리스 재질의 가열식 아기 가습기입니다카드사별 할인 받을 ...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757897",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/81339.png",
+      "published_at": "2026-12-21T12:23:13+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/81339/"
+    },
     {
       "id": 80404,
       "title": "글라스 에어프라이어 4.5L / 6L / 크리스피 (64,980원~/무료)",
