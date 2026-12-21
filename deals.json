@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 181,
+  "count": 182,
   "deals": [
+    {
+      "id": 79831,
+      "title": "필립스 에브니아 32M2N5800 4K IPS 모니터 (449,700원)",
+      "mall": "쿠팡",
+      "category": "IT/가전",
+      "effective_price": "449,700원",
+      "price_krw": 449700,
+      "verdict": "주목할 특가",
+      "summary": "• 쿠팡 등록 특가 (루리웹 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "https://link.coupang.com/a/jEpUiGOL0u",
+      "affiliate_provider": "coupang",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/79831.webp",
+      "published_at": "2026-12-21T10:12:47+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/79831/"
+    },
     {
       "id": 79829,
       "title": "네이버플러스 멤버십 데이+멤버십 선착순 쿠폰 (12/21)",
