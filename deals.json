@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 199,
+  "count": 200,
   "deals": [
+    {
+      "id": 85310,
+      "title": "루컴즈 크런치 마스터 에어프라이어 4.0L+1.5L (89,000원)",
+      "mall": "오늘의집",
+      "category": "IT/가전",
+      "effective_price": "89,000원",
+      "price_krw": 89000,
+      "verdict": "주목할 특가",
+      "summary": "• 오늘의집 등록 특가 (뽐뿌 검증 피드).\n• 오늘의집에서 루컴즈 에어프라이어 8만 9천원에 나오네요. 4.0L랑 1.5L...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758000",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/85310.jpg",
+      "published_at": "2026-12-21T18:16:29+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/85310/"
+    },
     {
       "id": 84937,
       "title": "삼성 G7 32인치 게이밍모니터 IPS UHD 144Hz (599,230원/무료)",
