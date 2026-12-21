@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 205,
+  "count": 206,
   "deals": [
+    {
+      "id": 85805,
+      "title": "JMW M5001A PLUS PRO 고성능 1700W 터보 BLDC 항공모터 헤어 드라이기 (51,200원/무료)",
+      "mall": "무신사",
+      "category": "IT/가전",
+      "effective_price": "51,200원 / 무료배송",
+      "price_krw": 51200,
+      "verdict": "주목할 특가",
+      "summary": "• 무신사 등록 특가 (뽐뿌 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758034",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/85805.jpg",
+      "published_at": "2026-12-21T20:22:18+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/85805/"
+    },
     {
       "id": 85928,
       "title": "TC-7 씨위드 허브 두피 클리닉 다시마 헤어 트리트먼트 500ml (5,990원/무배)",
