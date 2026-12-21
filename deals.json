@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 202,
+  "count": 203,
   "deals": [
+    {
+      "id": 85116,
+      "title": "드리미 T16 폼워시 S급 미개봉리퍼 (359,000원/무료)",
+      "mall": "롯데온",
+      "category": "IT/가전",
+      "effective_price": "359,000원 / 무료배송",
+      "price_krw": 359000,
+      "verdict": "주목할 특가",
+      "summary": "• 롯데온 등록 특가 (뽐뿌 검증 피드).\n• 드리미 폼워시 미개봉 리퍼상품입니다애완동물 키우시거나 주방 기름때 없앨 때 ...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757993",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/85116.jpg",
+      "published_at": "2026-12-21T19:20:00+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/85116/"
+    },
     {
       "id": 85611,
       "title": "유닉스 에어샷 랩모션 스타일러+미니캐리어+쇼핑백 (177,000원/무료)",
