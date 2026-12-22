@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 216,
+  "count": 217,
   "deals": [
+    {
+      "id": 90347,
+      "title": "마이디어 자동먼지비움 BLDC 무선 청소기 MP8 블랙 (164,000원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "164,000원 무료배송",
+      "price_krw": 164000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 자동먼지비움 스테이션+BLDC 모터 무선청소기, 평시 20만원대 대비 특가\n• 국내 공식 AS 1년 보증, 먼지봉투 유지비 감안해 자취·서브용 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758212",
+      "affiliate_provider": "none",
+      "thumbnail_url": "",
+      "published_at": "2026-12-22T15:08:16+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/90347/"
+    },
     {
       "id": 90283,
       "title": "독거미 AULA 쿤룬 KUNLUN L5 듀얼8K 블루투스 무선 게이밍 마우스 (50,200원,무료)",
