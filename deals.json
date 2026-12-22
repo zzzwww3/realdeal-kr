@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 215,
+  "count": 216,
   "deals": [
+    {
+      "id": 90283,
+      "title": "독거미 AULA 쿤룬 KUNLUN L5 듀얼8K 블루투스 무선 게이밍 마우스 (50,200원,무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "쿠폰+카드 7% 적용 50,200원 무료배송",
+      "price_krw": 50200,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 듀얼 8K 폴링레이트·햅틱 피드백 무선 마우스 직구 5만 원 초반대\n• 해외직구 상품, 삼성·NH·BC·롯데·IBK나라사랑카드 7% 할인 필수",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758196",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/90283.png",
+      "published_at": "2026-12-22T14:19:29+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/90283/"
+    },
     {
       "id": 90224,
       "title": "로지텍 토이스토리 에디션 G413SE+G102 (92,070원/무배)",
@@ -14,7 +29,7 @@
       "summary": "• 로지텍 G413 SE 키보드·G102 마우스 토이스토리 에디션 합본\n• 앱 쿠폰 적용 필수, 기존 특가 8만원 대비 가격 메리트 평이함",
       "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758189",
       "affiliate_provider": "none",
-      "thumbnail_url": "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/20261222124056_TSe80SSr1p.png",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/90224.png",
       "published_at": "2026-12-22T13:38:41+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/90224/"
     },
