@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 213,
+  "count": 214,
   "deals": [
+    {
+      "id": 90036,
+      "title": "삼성 갤럭시 버즈 코어 SM-R410 블루투스 이어폰 액티브 노이즈 캔슬링 글로벌버전 (카드 47,210원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "쿠폰+카드할인 체감 47,210원 무료배송",
+      "price_krw": 47210,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• ANC·IP54·최대 35시간 재생 지원 보급형 버즈, 평시가 대비 약 1만원 할인\n• 해외직구 글로벌버전(국내 AS 제한·통관부호 필요), 쿠폰+카드할인 조건 확인",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758147",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/90036.jpg",
+      "published_at": "2026-12-22T11:04:38+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/90036/"
+    },
     {
       "id": 89976,
       "title": "미지아 무선 차량용 청소기 (48,460원/무료배송)",
@@ -14,7 +29,7 @@
       "summary": "• 샤오미 미지아 무선 차량용 청소기 국내몰 쿠폰가 4.8만원대\n• 해외직구 여부·세부 모델명(흡입력) 및 쿠폰 적용 확인 필요",
       "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758123",
       "affiliate_provider": "none",
-      "thumbnail_url": "",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/89976.jpg",
       "published_at": "2026-12-22T10:10:45+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/89976/"
     },
