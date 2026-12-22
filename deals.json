@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 220,
+  "count": 221,
   "deals": [
+    {
+      "id": 90572,
+      "title": "ps5 파이널판타지 택틱스 이발리스 크로니클즈 33,800원유배",
+      "mall": "네이버쇼핑",
+      "category": "게임/SW",
+      "effective_price": "33,800원 유료배송 (배송비 포함 약 36,800원대)",
+      "price_krw": 33800,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 정가 59,800원 대비 약 38% 할인, 업데이트로 공식 한국어 자막 지원\n• PS5 디스크 드라이브 필요, 인핸스드 모드 한정 한국어 지원 주의",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/110112",
+      "affiliate_provider": "none",
+      "thumbnail_url": "",
+      "published_at": "2026-12-22T21:20:30+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/90572/"
+    },
     {
       "id": 90492,
       "title": "스틸시리즈 아크티스 게임버즈 게이밍 이어폰 (140,400원/무료)",
