@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 214,
+  "count": 215,
   "deals": [
+    {
+      "id": 90224,
+      "title": "로지텍 토이스토리 에디션 G413SE+G102 (92,070원/무배)",
+      "mall": "오늘의집",
+      "category": "IT/가전",
+      "effective_price": "92,070원 무료배송 (앱전용 장바구니 쿠폰 적용가)",
+      "price_krw": 92070,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 로지텍 G413 SE 키보드·G102 마우스 토이스토리 에디션 합본\n• 앱 쿠폰 적용 필수, 기존 특가 8만원 대비 가격 메리트 평이함",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758189",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/20261222124056_TSe80SSr1p.png",
+      "published_at": "2026-12-22T13:38:41+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/90224/"
+    },
     {
       "id": 90036,
       "title": "삼성 갤럭시 버즈 코어 SM-R410 블루투스 이어폰 액티브 노이즈 캔슬링 글로벌버전 (카드 47,210원/무료)",
