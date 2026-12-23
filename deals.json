@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 224,
+  "count": 226,
   "deals": [
+    {
+      "id": 90707,
+      "title": "앤커 졸로 22.5W 보조배터리 10000mAh (24,560원/무료배송)",
+      "mall": "토스쇼핑",
+      "category": "IT/가전",
+      "effective_price": "24,560원 무료배송",
+      "price_krw": 24560,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• C타입 케이블 일체형 10000mAh 모델, 국내 정발 상시가 대비 약 15% 할인\n• 최대 22.5W 출력이라 노트북·초고속충전 45W용이 아닌 스마트폰 휴대용에 적합",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758581",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1223/20261223193018_hSGVx9zc.jpg",
+      "published_at": "2026-12-23T21:08:30+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/90707/"
+    },
+    {
+      "id": 91188,
+      "title": "돌체구스토 커피머신 지니오S 베이직+캡슐 컨테이너+컵펜셋트 (45,570원/무료)",
+      "mall": "롯데온",
+      "category": "IT/가전",
+      "effective_price": "45,570원 무료배송 (쿠폰 적용가)",
+      "price_krw": 45570,
+      "verdict": "바로 담을 수준",
+      "summary": "• 지니오S 베이직 본체+캡슐 컨테이너+컵펜 세트 구성 4.5만원대\n• 돌체구스토 전용 캡슐 규격 호환, 롯데온 쿠폰 적용 조건 확인 필요",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758608",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/91188.jpg",
+      "published_at": "2026-12-23T21:07:09+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/91188/"
+    },
     {
       "id": 90730,
       "title": "MSI PRO MP275PG E14 144 모니터(150,410원/무료)",
