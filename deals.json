@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 233,
+  "count": 234,
   "deals": [
+    {
+      "id": 101747,
+      "title": "Cheerdots 치어닷 치어플레이 스마트 리모컨 폰 태블릿 (네이버 멤버십, 쿠폰 적용가 48,550원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "48,550원 무료배송 (네이버 멤버십·직구 쿠폰 적용가)",
+      "price_krw": 48550,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 블루투스 에어마우스·터치패드 리모컨, 공홈가 대비 낮은 4만원대 후반\n• 해외직구 상품이며 네이버 멤버십 및 직구 쿠폰 중복 적용 필요",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758696",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/101747.jpg",
+      "published_at": "2026-12-24T12:23:39+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/101747/"
+    },
     {
       "id": 101137,
       "title": "LEZEN 듀웰 미니 가습기 3단 무드등O 간편세척 (9,800원/무료)",
