@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 234,
+  "count": 236,
   "deals": [
+    {
+      "id": 102168,
+      "title": "에너자이저 서지보호 납작플러그 얼티메이트 멀티탭, 6구, 화이트, 2m, 1개 (26490/무료)",
+      "mall": "토스쇼핑",
+      "category": "IT/가전",
+      "effective_price": "26,490원 무료배송",
+      "price_krw": null,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 서지보호·과부하차단·납작플러그 6구 2m 멀티탭, 시중가 대비 약 1만원 저렴\n• PC·가전 전원 보호용 적합, 고용량 전열기기 동시 연결 시 정격용량 확인 필수",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758699",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/102168.png",
+      "published_at": "2026-12-24T13:02:56+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/102168/"
+    },
+    {
+      "id": 102235,
+      "title": "슈어 MV6 Gen2 USB-C 2세대 게이밍 마이크 (249,000원/무배)",
+      "mall": "컴퓨존",
+      "category": "IT/가전",
+      "effective_price": "249,000원 무료배송 (컴퓨존 쿠폰 적용가)",
+      "price_krw": 249000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 정가 30.3만 신형 2세대 약 18% 할인, 노이즈 제거 강도 조절 추가\n• 컴퓨존 로그인 쿠폰 적용 필수, USB-C 전용 다이내믹 마이크",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758700",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/102235.jpg",
+      "published_at": "2026-12-24T13:02:21+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/102235/"
+    },
     {
       "id": 101747,
       "title": "Cheerdots 치어닷 치어플레이 스마트 리모컨 폰 태블릿 (네이버 멤버십, 쿠폰 적용가 48,550원/무료)",
