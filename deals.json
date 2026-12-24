@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 236,
+  "count": 237,
   "deals": [
+    {
+      "id": 102601,
+      "title": "한일 전자식 가정용 컨벡션 히터 (64,410원/무료)",
+      "mall": "SSG",
+      "category": "IT/가전",
+      "effective_price": "64,410원 / 무료배송",
+      "price_krw": 64410,
+      "verdict": "주목할 특가",
+      "summary": "• SSG 등록 특가 (뽐뿌 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758705",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/102601.jpg",
+      "published_at": "2026-12-24T13:37:00+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/102601/"
+    },
     {
       "id": 102168,
       "title": "에너자이저 서지보호 납작플러그 얼티메이트 멀티탭, 6구, 화이트, 2m, 1개 (26490/무료)",
