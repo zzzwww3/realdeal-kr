@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 229,
+  "count": 230,
   "deals": [
+    {
+      "id": 100679,
+      "title": "LEADJOY XENO Pro 무선게임패드(29,970원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "게임/SW",
+      "effective_price": "네이버멤버십 적용 29,970원 무료배송",
+      "price_krw": 29970,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 장력 조절 TMR 스틱·기계식 버튼·1000Hz 탑재 패드 2만 원대 후반 특가\n• 네이버멤버십 쿠폰 필요, 단품/충전독 옵션 및 해외직구 배송 여부 확인 권장",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/110162",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/100679.webp",
+      "published_at": "2026-12-24T10:49:43+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/100679/"
+    },
     {
       "id": 100339,
       "title": "미지아 구강세정기 2세대 MEO705 업그레이드버전 단품 (18,450원/무료)",
