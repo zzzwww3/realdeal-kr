@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 244,
+  "count": 245,
   "deals": [
+    {
+      "id": 108054,
+      "title": "구글 플레이 기프트코드 10만(92,000원/무료)",
+      "mall": "카카오쇼핑",
+      "category": "게임/SW",
+      "effective_price": "92,000원 (코드 즉시 발송)",
+      "price_krw": 92000,
+      "verdict": "무난한 상시 핫딜 수준",
+      "summary": "• 구글 플레이 기프트코드 10만 원권 8% 할인가 92,000원\n• 안드로이드 인앱결제·유튜브 프리미엄·구글원 결제 유저 추천",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/110178",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/108054.webp",
+      "published_at": "2026-12-24T21:41:17+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/108054/"
+    },
     {
       "id": 107755,
       "title": "PS5 엘리엇의 천 년 이야기 컬렉터스 에디션 (144,800/무배)",
