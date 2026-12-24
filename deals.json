@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 245,
+  "count": 246,
   "deals": [
+    {
+      "id": 108391,
+      "title": "구글 기프트카드 8% 할인 10만원 (92,000원/무료)",
+      "mall": "카카오쇼핑",
+      "category": "게임/SW",
+      "effective_price": "10만원권 92,000원 (8% 즉시 할인)",
+      "price_krw": 92000,
+      "verdict": "바로 담을 수준",
+      "summary": "• 구글 기프트카드 상시 할인율(3~5%) 웃도는 8% 할인 딜\n• 카카오 선물하기 발송 코드 방식, 구매 수량 제한 및 소진 주의",
+      "url": "https://gift.kakao.com/product/14791833https://gift.kakao.com/product/14791688",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/108391.jpg",
+      "published_at": "2026-12-24T22:13:37+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/108391/"
+    },
     {
       "id": 108054,
       "title": "구글 플레이 기프트코드 10만(92,000원/무료)",
