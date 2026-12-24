@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 227,
+  "count": 229,
   "deals": [
+    {
+      "id": 100339,
+      "title": "미지아 구강세정기 2세대 MEO705 업그레이드버전 단품 (18,450원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "18,450원 무료배송 (네이버 멤버십+해외직구 쿠폰가)",
+      "price_krw": 18450,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 샤오미 미지아 MEO705 구강세정기 1만 8천원대, C타입·3단 수압 조절\n• 네이버 멤버십 홀리데이·해외직구 쿠폰 적용 필수, 직구 배송기간 감안",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758664",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/100339.jpg",
+      "published_at": "2026-12-24T10:11:37+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/100339/"
+    },
+    {
+      "id": 100338,
+      "title": "모니터 조명 스크린바 1S LED 라이트 스탠드 램프 (26,910원/무배)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "26,910원 무료배송 (해외직구 쿠폰 적용가)",
+      "price_krw": 26910,
+      "verdict": "바로 담을 수준",
+      "summary": "• 샤오미 스크린바 1S(Ra95·무선 리모컨·앱 연동) 2만원대 후반 직구 특가\n• 해외직구 쿠폰(25일 10시 마감) 적용 필수, 개인통관부호 필요·배송 대기 있음",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758665",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/100338.jpg",
+      "published_at": "2026-12-24T10:11:18+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/100338/"
+    },
     {
       "id": 100039,
       "title": "필립스 5000 시리즈 전기면도기 딥블랙 S5898/33 (99,000원/무료)",
