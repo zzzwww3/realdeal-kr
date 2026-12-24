@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 243,
+  "count": 244,
   "deals": [
+    {
+      "id": 107755,
+      "title": "PS5 엘리엇의 천 년 이야기 컬렉터스 에디션 (144,800/무배)",
+      "mall": "네이버쇼핑",
+      "category": "게임/SW",
+      "effective_price": "144,800원 무료배송",
+      "price_krw": 144800,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 출시가 292,600원 대비 약 50% 인하, 본편·디오라마 시계·OST 포함\n• PS5 디스크 드라이브 필수, HD-2D 액션 RPG 한정판 소장용 추천",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/110177",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/107755.webp",
+      "published_at": "2026-12-24T21:13:55+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/107755/"
+    },
     {
       "id": 107536,
       "title": "드리미 L40s Pro Ultra 로봇청소기 (네페 561,330원/무료)",
