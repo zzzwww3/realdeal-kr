@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 238,
+  "count": 239,
   "deals": [
+    {
+      "id": 105341,
+      "title": "필립스 전자동 커피머신 EP2224/49 밀크 스팀봉+먼스원두 2개 (292,020원/무료)",
+      "mall": "카카오쇼핑",
+      "category": "IT/가전",
+      "effective_price": "292,020원 무료배송 (카카오멤버십 적립 시 체감 약 280,000원)",
+      "price_krw": 292020,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 필립스 입문형 전자동 머신+원두 2봉 증정, 통상 핫딜가 수준\n• 쿠폰 2종·카카오페이 선착순 할인 조건, 자동 세척 아님(스팀봉 수동)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758768",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/105341.png",
+      "published_at": "2026-12-24T17:39:51+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/105341/"
+    },
     {
       "id": 103389,
       "title": "필립스 1200시리즈 전자동 커피머신 라떼클래식 EP1220/19 (275,370원/무료)",
