@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 240,
+  "count": 241,
   "deals": [
+    {
+      "id": 105653,
+      "title": "제니퍼룸 전자동 커피머신 바리스타 아르떼 (322,050원/무료)",
+      "mall": "오늘의집",
+      "category": "IT/가전",
+      "effective_price": "322,050원 무료배송 (장바구니 5% 쿠폰 적용가)",
+      "price_krw": 322050,
+      "verdict": "역대가 추천",
+      "summary": "• 18cm 슬림 전자동 머신, 19바·아메리카노 바이패스 지원 역대가 수준\n• 스팀 노즐 미탑재 블랙커피 전용, 오늘의집 장바구니 5% 쿠폰 적용 필수",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758777",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/105653.jpg",
+      "published_at": "2026-12-24T18:09:16+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/105653/"
+    },
     {
       "id": 105584,
       "title": "앤커 사운드코어 셀렉트4 Go 블루투스 스피커 (22,010원/무료)",
