@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 230,
+  "count": 232,
   "deals": [
+    {
+      "id": 100528,
+      "title": "아이패드 에어 6세대 M2 13인치 WiFi 256gb (삼성카드 999,000원/무료배송)",
+      "mall": "신세계몰",
+      "category": "IT/가전",
+      "effective_price": "999,000원 무료배송 (7% 쿠폰+삼성카드, 관부가세 포함)",
+      "price_krw": 999000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• M2 13인치 256GB 국내 정가 134만 대비 약 34만원 저렴한 99만원대\n• 해외직구 상품으로 A/S 및 충전기 플러그 규격 확인, 삼성카드 결제 필수",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758671",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/100528.jpg",
+      "published_at": "2026-12-24T11:17:39+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/100528/"
+    },
+    {
+      "id": 100949,
+      "title": "큐씨와이 QCY C50I 무선 블루투스 이어폰 오픈형 이어클립 (쿠폰 적용가 17,190원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "17,190원 무료배송 (선착순 쿠폰 적용가)",
+      "price_krw": 17190,
+      "verdict": "가성비 입문용 추천",
+      "summary": "• 블루투스 6.0·LDAC 지원 이어클립, 평소 2만원대 대비 최저가 수준\n• 선착순 쿠폰 소진 시 가격 변동 가능, 오픈형이라 차음성은 낮음",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758679",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/100949.jpg",
+      "published_at": "2026-12-24T11:17:20+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/100949/"
+    },
     {
       "id": 100679,
       "title": "LEADJOY XENO Pro 무선게임패드(29,970원/무료)",
