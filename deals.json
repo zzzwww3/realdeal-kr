@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 237,
+  "count": 238,
   "deals": [
+    {
+      "id": 103389,
+      "title": "필립스 1200시리즈 전자동 커피머신 라떼클래식 EP1220/19 (275,370원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "275,370원 무료배송 (적립 체감 26만원대)",
+      "price_krw": 275370,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 필립스 1200시리즈 전자동 에스프레소 머신, 20만원대 중반 무난한 특가\n• 10% 쿠폰 적용 필수, 스팀 완드 수동 거품 방식이라 입문용으로 적합",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758717",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/103389.jpg",
+      "published_at": "2026-12-24T14:47:05+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/103389/"
+    },
     {
       "id": 102601,
       "title": "한일 전자식 가정용 컨벡션 히터 (64,410원/무료)",
