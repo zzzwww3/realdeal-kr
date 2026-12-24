@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 242,
+  "count": 243,
   "deals": [
+    {
+      "id": 107536,
+      "title": "드리미 L40s Pro Ultra 로봇청소기 (네페 561,330원/무료)",
+      "mall": "롯데온",
+      "category": "IT/가전",
+      "effective_price": "네이버페이 결제 561,330원 (무료배송)",
+      "price_krw": 561330,
+      "verdict": "역대가 추천",
+      "summary": "• 온수 세척·열풍 건조·엉킴 방지 올인원 로청 56만원대 역대급 최저가 수준\n• 롯데온 내 네이버페이 결제 필수, 50만원대 가성비 올인원 로봇청소기 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758812",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/107536.jpg",
+      "published_at": "2026-12-24T20:56:21+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/107536/"
+    },
     {
       "id": 106195,
       "title": "모바 Z60 로봇청소기, 신규가입 1만원 쿠폰 쓰면 589,000원(무배)",
