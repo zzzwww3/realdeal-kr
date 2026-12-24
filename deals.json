@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 241,
+  "count": 242,
   "deals": [
+    {
+      "id": 106195,
+      "title": "모바 Z60 로봇청소기, 신규가입 1만원 쿠폰 쓰면 589,000원(무배)",
+      "mall": "",
+      "category": "IT/가전",
+      "effective_price": "신규가입 1만원 쿠폰 체감 589,000원 무료배송",
+      "price_krw": 589000,
+      "verdict": "역대가 추천",
+      "summary": "• 28,000Pa 흡입·롤러 물걸레·온수세척 탑재, 일반가 대비 30만원 이상 저렴\n• 유튜브 공동구매 링크 및 신규가입 1만원 쿠폰 적용 필수, 설치 공간 사전 확인",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758790",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/106195.png",
+      "published_at": "2026-12-24T18:57:57+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/106195/"
+    },
     {
       "id": 105653,
       "title": "제니퍼룸 전자동 커피머신 바리스타 아르떼 (322,050원/무료)",
