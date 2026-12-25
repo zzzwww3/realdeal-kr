@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 248,
+  "count": 249,
   "deals": [
+    {
+      "id": 116823,
+      "title": "체리 MX 3.0S RGB 무선 화이트 기계식 키보드 (78,631원/무료)",
+      "mall": "카카오쇼핑",
+      "category": "IT/가전",
+      "effective_price": "78,631원 무료배송 (쿠폰+카드/페이 할인 적용가)",
+      "price_krw": 78631,
+      "verdict": "역대가 추천",
+      "summary": "• 체리 정품 무선 RGB+알루미늄 하우징 7만 원대 후반 역대가\n• 초특딜 5% 쿠폰 및 카카오페이/카드 할인 조건 확인 필수",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758856",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/116823.jpg",
+      "published_at": "2026-12-25T10:21:43+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/116823/"
+    },
     {
       "id": 116661,
       "title": "앤커 25000mAh 165W 보조배터리 (74,465원/무료)",
