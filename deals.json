@@ -4,6 +4,21 @@
   "count": 250,
   "deals": [
     {
+      "id": 120389,
+      "title": "앤커 랩탑 파워뱅크 25000mAh 165W 보조배터리 (74,465원/무료)",
+      "mall": "카카오쇼핑",
+      "category": "IT/가전",
+      "effective_price": "74,465원 무료배송",
+      "price_krw": 74465,
+      "verdict": "바로 담을 수준",
+      "summary": "• 25000mAh 165W C타입 케이블 일체형, 평시 9~10만원대 대비 특가\n• 단일 최대 100W 출력, 기내 반입 가능 및 국내 정발 2년 A/S 지원",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758896",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/120389.jpg",
+      "published_at": "2026-12-25T15:33:54+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/120389/"
+    },
+    {
       "id": 116453,
       "title": "삼성전자 갤럭시 A57 5G 글로벌판 128G (삼성카드 497,000원/무료배송)",
       "mall": "신세계몰",
@@ -3737,21 +3752,6 @@
       "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/25.jpg",
       "published_at": "2026-12-09T21:18:22+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/25/"
-    },
-    {
-      "id": 19,
-      "title": "애플 에어팟 5세대 $89",
-      "mall": "아마존",
-      "category": "IT/가전",
-      "effective_price": "$89 (관부가세 면제 / 배대지 프로모션 시 무배)",
-      "price_krw": 124600,
-      "verdict": "조건 맞으면 바로 담을 수준",
-      "summary": "• 오픈형 ANC 지원 모델 $89 특가, 미국 직구 면세 한도 내\n• 아이포터 국민카드 무배 조건 확인 및 해외직구 AS 유의",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=126998",
-      "affiliate_provider": "none",
-      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/19.png",
-      "published_at": "2026-12-09T21:18:05+09:00",
-      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/19/"
     }
   ]
 }
