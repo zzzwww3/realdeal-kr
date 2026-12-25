@@ -4,6 +4,21 @@
   "count": 250,
   "deals": [
     {
+      "id": 123258,
+      "title": "로지텍 MX Master 3S 무선 블루투스 에디션 마우스(65,900원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "카드할인 체감 65,900원 무료배송",
+      "price_krw": 65900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 사무용 플래그십 MX Master 3S 직구품 6만5천원대 호가\n• 블루투스 에디션(볼트 리시버 미포함 추정), 삼성·NH농협카드 필요",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758917",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/123258.png",
+      "published_at": "2026-12-25T19:47:05+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/123258/"
+    },
+    {
       "id": 120143,
       "title": "앤커 사운드코어 슬립 A20 수면용 블루투스 이어폰 (86,900원/무료)",
       "mall": "앤커공홈",
@@ -3737,21 +3752,6 @@
       "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/82.webp",
       "published_at": "2026-12-09T22:50:28+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/82/"
-    },
-    {
-      "id": 81,
-      "title": "미니 코지 룸 : Lo-Fi (데스크톱 유틸리티 앱)",
-      "mall": "스팀",
-      "category": "게임/SW",
-      "effective_price": "2,940원 (디지털 다운로드)",
-      "price_krw": 2940,
-      "verdict": "취향 맞으면 추천",
-      "summary": "• 2,940원대 부담 없는 가격의 집중·Lo-Fi 데스크톱 유틸리티\n• 단순 BGM·작업 보조 용도라 게임성 기대 시 비추천",
-      "url": "https://www.algumon.com/n/deal/1086833",
-      "affiliate_provider": "none",
-      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/81.webp",
-      "published_at": "2026-12-09T22:49:53+09:00",
-      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/81/"
     }
   ]
 }
