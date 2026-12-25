@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 247,
+  "count": 248,
   "deals": [
+    {
+      "id": 116661,
+      "title": "앤커 25000mAh 165W 보조배터리 (74,465원/무료)",
+      "mall": "카카오쇼핑",
+      "category": "IT/가전",
+      "effective_price": "74,465원 무료배송",
+      "price_krw": 74465,
+      "verdict": "바로 담을 수준",
+      "summary": "• 25000mAh 대용량·최대 165W 고출력, 정가 대비 체감 할인폭 큼\n• 노트북·UMPC 충전용 추천, 항공기 기내 반입 가능 용량(90Wh급)",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/110191",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/116661.webp",
+      "published_at": "2026-12-25T10:04:41+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/116661/"
+    },
     {
       "id": 116016,
       "title": "삼성전자 갤럭시 버즈4 프로 블루투스 이어폰 SM-R640 (305,050원/무료)",
