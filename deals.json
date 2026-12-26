@@ -4,6 +4,21 @@
   "count": 250,
   "deals": [
     {
+      "id": 135403,
+      "title": "닌텐도 스위치 포켓몬스터 레전드 ZA 특전미포함 (48,500원/무료)",
+      "mall": "롯데온",
+      "category": "게임/SW",
+      "effective_price": "48,500원 무료배송",
+      "price_krw": 48500,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 정가 64,800원 대비 약 25% 할인, 4만 원 후반대 신품 무난가\n• 스위치 1 버전 및 특전 미포함 상품, 순수 플레이 목적 구매자에게 적합",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758990",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/135403.jpg",
+      "published_at": "2026-12-26T13:25:15+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/135403/"
+    },
+    {
       "id": 134238,
       "title": "디베아 하이라이트 히터 오브히터, 1개(71900/무료)",
       "mall": "토스쇼핑",
@@ -3737,21 +3752,6 @@
       "thumbnail_url": "https://www.algumon.com/assets/img/post-thumb.png?v=2",
       "published_at": "2026-12-10T12:32:32+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/232/"
-    },
-    {
-      "id": 154,
-      "title": "PS5 포텔 플레이어 미드나이트 블랙 (368,000원/무배)",
-      "mall": "컴퓨존",
-      "category": "게임/SW",
-      "effective_price": "368,000원 무료배송 (19시 라이브 최대 할인가)",
-      "price_krw": 368000,
-      "verdict": "조건 맞으면 추천",
-      "summary": "• 컴퓨존 19시 라이브 최대 할인가 368,000원 무료배송\n• 컴퓨존 자주 이용 시 체감가 유리, 슬림 합본 구성과 비교 권장",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755378",
-      "affiliate_provider": "none",
-      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/154.jpg",
-      "published_at": "2026-12-10T08:46:17+09:00",
-      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/154/"
     }
   ]
 }
