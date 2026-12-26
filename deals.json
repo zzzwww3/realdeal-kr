@@ -4,6 +4,21 @@
   "count": 250,
   "deals": [
     {
+      "id": 134238,
+      "title": "디베아 하이라이트 히터 오브히터, 1개(71900/무료)",
+      "mall": "토스쇼핑",
+      "category": "IT/가전",
+      "effective_price": "71,900원 무료배송",
+      "price_krw": null,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 360도 하이라이트 전기히터(DHH27), 통상가 대비 약 10~20% 저렴한 최저가권\n• 최대 소비전력 1,500W로 가정용 누진세 유의 및 벽체 단독 콘센트 직결 권장",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758978",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/134238.png",
+      "published_at": "2026-12-26T13:08:13+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/134238/"
+    },
+    {
       "id": 132408,
       "title": "블라우풍트 아동 청력보호 LED 블루투스 6.0 키즈 헤드폰, BLP-BH551, 아이보리, 1개(18140/무료)",
       "mall": "토스쇼핑",
@@ -3737,21 +3752,6 @@
       "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/154.jpg",
       "published_at": "2026-12-10T08:46:17+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/154/"
-    },
-    {
-      "id": 17,
-      "title": "보스 사운드링크 마이크로 스피커 2세대 (59달러/무료)",
-      "mall": "아마존",
-      "category": "IT/가전",
-      "effective_price": "59달러(약 8.3만원) + 배대지 배송비 별도",
-      "price_krw": null,
-      "verdict": "배대지 감안해도 추천",
-      "summary": "• 보스 2세대 포터블 스피커 정가 대비 큰 폭 할인\n• 한국 직배 불가로 미국 배대지 비용·기간 고려 필요",
-      "url": "https://www.amazon.com/dp/B0FDLD34V5?ie=UTF8&m=ATVPDKIKX0DER",
-      "affiliate_provider": "none",
-      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/17.jpg",
-      "published_at": "2026-12-09T23:55:42+09:00",
-      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/17/"
     }
   ]
 }
