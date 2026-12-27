@@ -4,6 +4,21 @@
   "count": 250,
   "deals": [
     {
+      "id": 151202,
+      "title": "애플 에어팟 5세대 액티브 노이즈캔슬링 ANC 관세포함 MKFW4 (154,460원/무료배송)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "카드할인 체감 154,460원 무료배송 (관세포함)",
+      "price_krw": 154460,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• ANC·IP57 지원 유선 충전 케이스 모델, 국내 정가 대비 약 22% 저렴\n• 해외직구 상품으로 무선충전 미지원 모델이며 삼성카드 등 결제조건 확인 필수",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759117",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/151202.jpg",
+      "published_at": "2026-12-27T13:11:14+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/151202/"
+    },
+    {
       "id": 150780,
       "title": "독거미 AULA 쿤룬 X5 무선 게이밍 마우스 PAW3955 EVO (52,440원/무료)",
       "mall": "G마켓",
@@ -3737,21 +3752,6 @@
       "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/383.webp",
       "published_at": "2026-12-10T17:44:04+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/383/"
-    },
-    {
-      "id": 268,
-      "title": "보스 QC 울트라 블루투스 헤드폰 2세대 체감가 42만원대 (무료/482,700원)",
-      "mall": "쿠팡",
-      "category": "IT/가전",
-      "effective_price": "482,700원 무료배송 / 체감 427,873원",
-      "price_krw": 482700,
-      "verdict": "조건 맞으면 추천",
-      "summary": "• 보스 QC 울트라 2세대 즉시할인·캐시백 합산 42만원대\n• 쿠페이머니 결제 및 쿠팡캐시 5만원 후지급 조건 확인 필요",
-      "url": "https://link.coupang.com/a/jmEfpSMwWy",
-      "affiliate_provider": "coupang",
-      "thumbnail_url": "",
-      "published_at": "2026-12-10T17:16:27+09:00",
-      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/268/"
     }
   ]
 }
