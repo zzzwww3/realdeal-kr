@@ -4,6 +4,21 @@
   "count": 250,
   "deals": [
     {
+      "id": 162784,
+      "title": "PS5 더 블러드 오브 던 워커 데이원 에디션 (39,800원)",
+      "mall": "네이버쇼핑",
+      "category": "게임/SW",
+      "effective_price": "39,800원",
+      "price_krw": 39800,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (루리웹 검증 피드).\n• 옵션별 가격·재고 변동 가능성 있으니 빠른 확인 권장.",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/110228",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/162784.webp",
+      "published_at": "2026-12-28T07:03:03+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/162784/"
+    },
+    {
       "id": 157105,
       "title": "PS5 마블 울버린 29,800원",
       "mall": "네이버쇼핑",
@@ -3737,21 +3752,6 @@
       "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/513.jpg",
       "published_at": "2026-12-10T22:40:50+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/513/"
-    },
-    {
-      "id": 483,
-      "title": "VIPER V3 PRO SE 외 3개",
-      "mall": "네이버쇼핑",
-      "category": "IT/가전",
-      "effective_price": "99,900원 (배송비 본문 확인)",
-      "price_krw": 99900,
-      "verdict": "바로 담을 수준",
-      "summary": "• 레이저 초경량 무선 게이밍 마우스 9만원대 특가\n• 옵션별 모델 차이·배송비·구성품 여부 확인 필요",
-      "url": "https://www.algumon.com/n/deal/1087465",
-      "affiliate_provider": "none",
-      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/483.webp",
-      "published_at": "2026-12-10T20:55:46+09:00",
-      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/483/"
     }
   ]
 }
