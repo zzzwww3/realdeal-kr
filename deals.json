@@ -4,6 +4,21 @@
   "count": 250,
   "deals": [
     {
+      "id": 152495,
+      "title": "조지루시 가열식 가습기 3.1L (254,320원/무료)",
+      "mall": "롯데온",
+      "category": "IT/가전",
+      "effective_price": "254,320원 무료배송 / 삼성페이 결제 시 236,520원",
+      "price_krw": 254320,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 세척 편한 포트형 3.1L 가열식 가습기, 정가 대비 약 20% 할인\n• 삼성페이 23.6만 적용 확인, 가열식 특성상 소비전력과 물 끓는 소음 감안",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759134",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/152495.jpg",
+      "published_at": "2026-12-27T15:03:12+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/152495/"
+    },
+    {
       "id": 151202,
       "title": "애플 에어팟 5세대 액티브 노이즈캔슬링 ANC 관세포함 MKFW4 (154,460원/무료배송)",
       "mall": "G마켓",
@@ -3737,21 +3752,6 @@
       "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/320.jpg",
       "published_at": "2026-12-10T17:50:09+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/320/"
-    },
-    {
-      "id": 383,
-      "title": "한성 27인치 QHD mini LED 모니터 TFG27Q32PM1152ZMW",
-      "mall": "쿠팡",
-      "category": "IT/가전",
-      "effective_price": "291,260원 (배송비 본문 확인)",
-      "price_krw": 291260,
-      "verdict": "바로 담을 수준",
-      "summary": "• 27인치 QHD 1152존 미니LED 모니터 29만원대 특가\n• 배송비·카드할인 조건 및 무결점 정책 구매 전 확인",
-      "url": "https://link.coupang.com/a/jmGcNbS0Cy",
-      "affiliate_provider": "coupang",
-      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/383.webp",
-      "published_at": "2026-12-10T17:44:04+09:00",
-      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/383/"
     }
   ]
 }
