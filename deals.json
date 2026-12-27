@@ -4,6 +4,21 @@
   "count": 250,
   "deals": [
     {
+      "id": 148940,
+      "title": "삼성 갤럭시 버즈 코어 SM-R410 이어폰 (43,600원/무료배송)",
+      "mall": "카카오쇼핑",
+      "category": "IT/가전",
+      "effective_price": "43,600원 무료배송",
+      "price_krw": 43600,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• ANC·윙팁 갖춘 삼성 보급형 무선 이어폰, 평소 직구가(4.6~5만원대) 대비 저렴\n• 해외직구(통관부호 필요), 글로벌 워런티 1년 국내 AS 가능, 갤럭시 유저 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759089",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/148940.jpg",
+      "published_at": "2026-12-27T09:53:03+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/148940/"
+    },
+    {
       "id": 139293,
       "title": "스팀보이 카본 온수매트 ST212 싱글 / 퀸 (208,050원~/무배)",
       "mall": "롯데홈쇼핑",
@@ -3737,21 +3752,6 @@
       "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/355.png",
       "published_at": "2026-12-10T16:37:39+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/355/"
-    },
-    {
-      "id": 333,
-      "title": "트로피코 트릴로지",
-      "mall": "스팀",
-      "category": "게임/SW",
-      "effective_price": "2,360원 (스팀 디지털)",
-      "price_krw": 2360,
-      "verdict": "고전 시뮬레이션 소장용 추천",
-      "summary": "• 트로피코 1~3편 합본 2천원대 초저가 구성\n• 구작 그래픽·공식 한국어 미지원 참고 필요",
-      "url": "https://www.algumon.com/n/deal/1087128",
-      "affiliate_provider": "none",
-      "thumbnail_url": "https://www.algumon.com/assets/img/post-thumb.png?v=2",
-      "published_at": "2026-12-10T16:14:22+09:00",
-      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/333/"
     }
   ]
 }
