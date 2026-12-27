@@ -4,6 +4,21 @@
   "count": 250,
   "deals": [
     {
+      "id": 155678,
+      "title": "필립스 2000시리즈 보이는 에어프라이어 4.2L 화이트+베이킹트레이 (82,650원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "82,650원 무료배송 / 적립 포함 체감 72,650원",
+      "price_krw": 82650,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 투명창 4.2L NA221/10 본품+전용 베이킹트레이 증정, 적립시 7.2만대\n• 네이버 앱 쿠폰 및 1만원 적립 적용 조건 확인 필요, 1~2인 가구 적합",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759167",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/155678.jpg",
+      "published_at": "2026-12-27T19:41:11+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/155678/"
+    },
+    {
       "id": 154391,
       "title": "필립스 그라인드앤 브루 드립커피머신 HD7997/20 (212,970원/무료)",
       "mall": "카카오쇼핑",
@@ -3737,21 +3752,6 @@
       "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/458.webp",
       "published_at": "2026-12-10T19:55:24+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/458/"
-    },
-    {
-      "id": 461,
-      "title": "HP 옴니북5 에어 14 스모크 실버 • 코어5 • 512GB • 16GB • WIN11 Home • 2026.12",
-      "mall": "쿠팡",
-      "category": "IT/가전",
-      "effective_price": "1,099,000원 (배송비 본문 확인)",
-      "price_krw": 1099000,
-      "verdict": "조건 맞으면 추천",
-      "summary": "• 윈도우11 포함 14형 경량 노트북, 16GB·512GB 실사용 스펙\n• 코어5 세부 CPU·카드 추가할인 확인 필요, 휴대·문서작업용 추천",
-      "url": "https://link.coupang.com/a/jmNEECNVAW",
-      "affiliate_provider": "coupang",
-      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/461.webp",
-      "published_at": "2026-12-10T19:28:31+09:00",
-      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/461/"
     }
   ]
 }
