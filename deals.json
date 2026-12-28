@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 9,
+  "count": 10,
   "deals": [
+    {
+      "id": 1477,
+      "title": "로지텍 MX Keys S 무선 저소음 키보드(84,900원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "84,900원 무료배송 (삼성/NH카드 7% 할인 적용가)",
+      "price_krw": 84900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 로지텍 MX Keys S 펜타그래프 무선 키보드 8만 중반대 핫딜가\n• 해외직구 상품으로 AS·한글 각인 여부 및 삼성/NH카드 필수 확인",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759399",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/1477.png",
+      "published_at": "2026-12-28T22:48:11+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/1477/"
+    },
     {
       "id": 26,
       "title": "Koofr 클라우드 1TB 평생 구독권 - Koofr Cloud Storage: Lifetime Subscription (1TB) ($129.99/무료)",
