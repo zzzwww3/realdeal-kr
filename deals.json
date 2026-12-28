@@ -4,6 +4,21 @@
   "count": 250,
   "deals": [
     {
+      "id": 170951,
+      "title": "벤티뉴 건조기시트 120매 1+1 (19,800원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "19,800원 / 무료배송",
+      "price_krw": 19800,
+      "verdict": "주목할 특가",
+      "summary": "• 네이버쇼핑 등록 특가 (뽐뿌 검증 피드).\n• 런칭 할인으로 1+1 행사하네요.총 240매라 한 장에 83원꼴입니다.건조기...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759334",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/170951.png",
+      "published_at": "2026-12-28T17:58:57+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/170951/"
+    },
+    {
       "id": 170895,
       "title": "아스토니쉬 인덕션 클리너 500ml + 전용 스크래퍼 증정 (10,260원/무료)",
       "mall": "롯데온",
@@ -3737,21 +3752,6 @@
       "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/715.webp",
       "published_at": "2026-12-11T12:35:44+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/715/"
-    },
-    {
-      "id": 628,
-      "title": "바이오쇼크 레거시 컬렉션",
-      "mall": "PSN",
-      "category": "게임/SW",
-      "effective_price": "10,500원 (PSN 디지털 다운로드)",
-      "price_krw": 10500,
-      "verdict": "시리즈 미보유 시 추천",
-      "summary": "• 바이오쇼크 1·2·인피니트 리마스터+DLC 합본 10,500원\n• PSN 정기 할인 단골가, 시리즈 미보유자 입문용 추천",
-      "url": "https://www.algumon.com/n/deal/1087840",
-      "affiliate_provider": "none",
-      "thumbnail_url": "https://www.algumon.com/assets/img/post-thumb.png?v=2",
-      "published_at": "2026-12-11T11:30:25+09:00",
-      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/628/"
     }
   ]
 }
