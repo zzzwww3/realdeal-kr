@@ -4,6 +4,21 @@
   "count": 250,
   "deals": [
     {
+      "id": 170895,
+      "title": "아스토니쉬 인덕션 클리너 500ml + 전용 스크래퍼 증정 (10,260원/무료)",
+      "mall": "롯데온",
+      "category": "IT/가전",
+      "effective_price": "10,260원 / 무료배송",
+      "price_krw": 10260,
+      "verdict": "주목할 특가",
+      "summary": "• 롯데온 등록 특가 (뽐뿌 검증 피드).\n• 인덕션/하이라이트 클리너라서 묵은거 눌러 붙은거 잘 지워집니다스크래퍼로 긁으...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759331",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/170895.jpg",
+      "published_at": "2026-12-28T17:52:45+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/170895/"
+    },
+    {
       "id": 169013,
       "title": "BLDC저소음 헤어 드라이기 (31,900/무료)",
       "mall": "롯데온",
@@ -3737,21 +3752,6 @@
       "thumbnail_url": "https://www.algumon.com/assets/img/post-thumb.png?v=2",
       "published_at": "2026-12-11T11:30:25+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/628/"
-    },
-    {
-      "id": 661,
-      "title": "에이수스 2026 젠북 A 16 스냅드래곤 스냅드래곤 X 시리즈 1세대",
-      "mall": "쿠팡",
-      "category": "IT/가전",
-      "effective_price": "1,396,370원 (배송비·추가할인 본문 확인)",
-      "price_krw": 1396370,
-      "verdict": "패스 권장",
-      "summary": "• 스냅드래곤 X 1세대 탑재 16인치 젠북 신형\n• 세부 스펙·정가 대비 할인폭 불명확, ARM 호환성 체크",
-      "url": "https://link.coupang.com/a/jnUiRtXIQe",
-      "affiliate_provider": "coupang",
-      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/661.webp",
-      "published_at": "2026-12-11T11:29:02+09:00",
-      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/661/"
     }
   ]
 }
