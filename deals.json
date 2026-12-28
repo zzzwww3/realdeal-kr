@@ -4,6 +4,21 @@
   "count": 250,
   "deals": [
     {
+      "id": 165804,
+      "title": "모노케어 멀티탭 일반 2구 1.2m 1+1 (8,920원/무료)",
+      "mall": "옥션",
+      "category": "IT/가전",
+      "effective_price": "8,920원 / 무료배송",
+      "price_krw": 8920,
+      "verdict": "주목할 특가",
+      "summary": "• 옥션 등록 특가 (뽐뿌 검증 피드).\n• 선착순 깜짝쿠폰이랑 마트&라이프 5% 쿠폰 같이 쓰면 개당 4,460원 나옵...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759225",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/165804.jpg",
+      "published_at": "2026-12-28T10:25:36+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/165804/"
+    },
+    {
       "id": 165194,
       "title": "PTC 온풍기 가정용 저전력 전기히터 외 (42,330원/무료)",
       "mall": "오늘의집",
@@ -3737,21 +3752,6 @@
       "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/588.webp",
       "published_at": "2026-12-11T07:06:02+09:00",
       "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/588/"
-    },
-    {
-      "id": 525,
-      "title": "샤오미 미지아 스마트 대용량 가습기 2 4.5L",
-      "mall": "쿠팡",
-      "category": "IT/가전",
-      "effective_price": "34,680원 (배송비 본문 확인)",
-      "price_krw": 34680,
-      "verdict": "조건 맞으면 추천",
-      "summary": "• 4.5L 대용량 상부급수·UV-C 살균 지원, 3만원대 중반 특가\n• 초음파식 특성상 정기 세척 필요, 국내 정발·와우배송 여부 확인",
-      "url": "https://link.coupang.com/a/jm5QbtdfCS",
-      "affiliate_provider": "coupang",
-      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/525.webp",
-      "published_at": "2026-12-10T23:42:51+09:00",
-      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/525/"
     }
   ]
 }
