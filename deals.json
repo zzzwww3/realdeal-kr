@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 10,
+  "count": 11,
   "deals": [
+    {
+      "id": 2347,
+      "title": "BOSE 보스 QC 헤드폰 2세대 (309,000원/무료)",
+      "mall": "11번가",
+      "category": "IT/가전",
+      "effective_price": "309,000원 무료배송",
+      "price_krw": 309000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 정가 35.9만 대비 5만원 할인, 230g 경량 2026년형 ANC 헤드폰\n• 역대가(28만원대)보단 높으나 카드 조건 없이 구매할 분께 적합",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759434",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/2347.jpg",
+      "published_at": "2026-12-29T11:02:57+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/2347/"
+    },
     {
       "id": 1477,
       "title": "로지텍 MX Keys S 무선 저소음 키보드(84,900원/무료)",
