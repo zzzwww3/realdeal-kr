@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 16,
+  "count": 17,
   "deals": [
+    {
+      "id": 2802,
+      "title": "브리츠 BZ-GX7 블루투스 스피커 (80,000원/무료)",
+      "mall": "네이버쇼핑",
+      "category": "IT/가전",
+      "effective_price": "단품 체감 60,200원 / 1+1(2대) 체감 80,200원 무료배송",
+      "price_krw": 80000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 20W·IPX7·오라캐스트 지원, 1+1 선택+포토리뷰 시 대당 약 4만원\n• 포토리뷰 19,800원 적립 전제 가격이며 2대 스테레오·확장 구성 시 추천",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759833",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/2802.jpg",
+      "published_at": "2026-12-31T14:31:38+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/2802/"
+    },
     {
       "id": 2482,
       "title": "바이오하자드 RE:4 스팀키 78% 할인 (10,800원/무료)",
