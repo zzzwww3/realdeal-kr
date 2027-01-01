@@ -1,8 +1,38 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 18,
+  "count": 20,
   "deals": [
+    {
+      "id": 3063,
+      "title": "독거미 AULA KUNLUN L5 듀얼8K 블루투스 햅틱 무선 게이밍 마우스(52,900원/무료)",
+      "mall": "G마켓",
+      "category": "IT/가전",
+      "effective_price": "52,900원 무료배송 (쿠폰+카드할인 적용)",
+      "price_krw": 52900,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 듀얼 8K·햅틱 지원 무선 마우스, 전작 X5 대비 무게·배터리·코팅 개선\n• 월첫쿠폰 및 삼성·롯데·BC카드 결제 시 최종가 적용, 한글 SW 지원",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759999",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/3063.png",
+      "published_at": "2027-01-01T14:38:53+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/3063/"
+    },
+    {
+      "id": 3074,
+      "title": "마샬워번 2 검정 (400,000/무료 이마트몰지점배송)",
+      "mall": "SSG",
+      "category": "IT/가전",
+      "effective_price": "400,000원 무료배송 (이마트몰 앱 지점배송)",
+      "price_krw": 400000,
+      "verdict": "조건 맞으면 추천",
+      "summary": "• 110W 출력 대형 블루투스 스피커 국내 정발품 40만원 무배 특가\n• 이마트몰 지점별 재고 상이, 후속작 워번3 출시된 이전 세대 모델",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759987",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/3074.png",
+      "published_at": "2027-01-01T14:38:31+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/3074/"
+    },
     {
       "id": 2897,
       "title": "조이트론 게임패트 엑스퍼트3 출시할인 / 34,900원",
