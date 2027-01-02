@@ -1,8 +1,23 @@
 {
   "channel": "@realdeal_kr",
   "bot": "@today_jupjup_bot",
-  "count": 20,
+  "count": 21,
   "deals": [
+    {
+      "id": 3396,
+      "title": "브리츠 스타일리쉬 블루투스 최신 6.0 오픈형 이어폰 (29,900원/무료)",
+      "mall": "롯데온",
+      "category": "IT/가전",
+      "effective_price": "29,900원 / 무료배송",
+      "price_krw": 29900,
+      "verdict": "주목할 특가",
+      "summary": "• 롯데온 등록 특가 (뽐뿌 검증 피드).\n• 브리츠 블투이어폰 3만원 안됩니다전화통화 많이 하시거나 이어폰 자주 끼셔야하...",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760148",
+      "affiliate_provider": "none",
+      "thumbnail_url": "https://zzzwww3.github.io/realdeal-kr/img/3396.jpg",
+      "published_at": "2027-01-02T20:43:53+09:00",
+      "detail_url": "https://zzzwww3.github.io/realdeal-kr/deals/3396/"
+    },
     {
       "id": 3063,
       "title": "독거미 AULA KUNLUN L5 듀얼8K 블루투스 햅틱 무선 게이밍 마우스(52,900원/무료)",
